@@ -2433,17 +2433,26 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .cantBeTraced = TRUE,
     },
 
+    [ABILITY_DRAGONIZE] =
+    {
+        .name = _("Dragonize"),
+        .description = COMPOUND_STRING("Normal moves become Dragon."),
+        .aiRating = 8,
+    },
+
+    [ABILITY_MEGA_SOL] =
+    {
+        .name = _("Mega Sol"),
+        .description = COMPOUND_STRING("Behaves like under sun."),
+        .aiRating = 7,
+    },
+
     [ABILITY_PIERCING_DRILL] =
     {
         .name = _("Piercing Drill"),
         .description = COMPOUND_STRING("Unimplemented."),
     },
 
-    [ABILITY_DRAGONIZE] =
-    {
-        .name = _("Dragonize"),
-        .description = COMPOUND_STRING("Unimplemented."),
-    },
 
     [ABILITY_313] =
     {
@@ -2457,11 +2466,6 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .description = COMPOUND_STRING("No special ability."),
     },
 
-    [ABILITY_MEGA_SOL] =
-    {
-        .name = _("Mega Sol"),
-        .description = COMPOUND_STRING("Unimplemented."),
-    },
 
     [ABILITY_316] =
     {
