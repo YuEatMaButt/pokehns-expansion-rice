@@ -2460,12 +2460,23 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .description = COMPOUND_STRING("No special ability."),
     },
 
+    [ABILITY_313] =
+    {
+        .name = _("-------"),
+        .description = COMPOUND_STRING("No special ability."),
+    },
+
     [ABILITY_314] =
     {
         .name = _("-------"),
         .description = COMPOUND_STRING("No special ability."),
     },
 
+    [ABILITY_MEGA_SOL] =
+    {
+        .name = _("-------"),
+        .description = COMPOUND_STRING("No special ability."),
+    },
 
     [ABILITY_316] =
     {
