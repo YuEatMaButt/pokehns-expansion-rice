@@ -12,7 +12,6 @@ EcruteakCity_PokemonCenter_EventScript_Bill::
 	playse SE_PC_OFF
 	delay 55
 	faceplayer
-	msgbox EcruteakCity_PokemonCenter1F_Text_Bill1, MSGBOX_DEFAULT
 	msgbox EcruteakCity_PokemonCenter1F_Text_Bill2, MSGBOX_DEFAULT
 	closemessage
 	call_if_eq VAR_FACING, DIR_NORTH, EcruteakCity_PokemonCenter_EventScript_BillLeaveBot
@@ -63,7 +62,7 @@ EcruteakCity_PokemonCenter_EventScript_Nerd::
 	lock
 	faceplayer
 	msgbox EcruteakCity_PokemonCenter1F_Text_GymGuide, MSGBOX_DEFAULT
-	closemessage
+	giveitem ITEM_RAICHUNITE_X
 	release
 	end
 
@@ -102,17 +101,16 @@ EcruteakCity_PokemonCenter1F_Text_Bill1:
 	.string "You've come at the right time.$"
 
 EcruteakCity_PokemonCenter1F_Text_Bill2:
-	.string "I just finished adjustments on my\n"
-	.string "POKéMON STORAGE SYSTEM.\p"
-	.string "You know that PC you use to store\n"
-	.string "all your POKéMON?\p"
-	.string "I developed that myself!\p"
-	.string "Now that I've installed this one,\n"
-	.string "my PC is running at all\l"
-	.string "POKéMON CENTERS in JOHTO and KANTO.\p"
-	.string "I have to hurry on back to\n"
-	.string "GOLDENROD and see my folks. Feel\l"
-	.string "free to visit anytime!\p"
+	.string "Hey there! I see you got a few\n"
+	.string "Gym badges now! That's great!\p"
+	.string "Keep up the the good hard work.\n"
+	.string "The Battle Frontier is waiting!\p"
+	.string "I have a friend, Bill, he asks\n"
+	.string "upcoming trainers all the time.\p"
+	.string "He should be visiting his folks in\n"
+	.string "GOLDENROD, I'm sure you could catch him.\p"
+	.string "I bet he has something neat\n"
+	.string "for trainers I send him!\p"
 	.string "Buh-bye!$"
 
 EcruteakCity_PokemonCenter1F_Text_PokefanM:
@@ -135,8 +133,9 @@ EcruteakCity_PokemonCenter1F_Text_CooltrainerF:
 	.string "His POKéMON are really tough too.$"
 
 EcruteakCity_PokemonCenter1F_Text_GymGuide:
-	.string "LAKE OF RAGE…\p"
-	.string "The appearance of a GYARADOS\n"
-	.string "swarm…\p"
-	.string "I smell a conspiracy. I know it!$"
+	.string "I'm one of Chu Bros!\p"
+	.string "My brother is somewhere in Johto.\n"
+	.string "See if you can find him.\p"
+	.string "If you do, he'll give you a Mega Stone.\n"
+	.string "Like this one!$"
 

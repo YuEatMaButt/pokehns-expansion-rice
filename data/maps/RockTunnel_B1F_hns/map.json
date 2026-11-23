@@ -182,6 +182,19 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "NULL",
       "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MAWILE",
+      "x": -2,
+      "y": 26,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "NULL",
+      "flag": "0"
     }
   ],
   "warp_events": [
@@ -235,7 +248,7 @@
       "x": 53,
       "y": 19,
       "elevation": 0,
-      "item": "ITEM_OVAL_STONE",
+      "item": "ITEM_SABLENITE",
       "flag": "FLAG_HIDDEN_ITEM_ROCKTUNNEL_B1F_OVAL_STONE"
     }
   ],

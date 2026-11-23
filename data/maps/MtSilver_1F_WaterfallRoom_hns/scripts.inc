@@ -59,7 +59,7 @@ MtSilver_1F_WaterfallRoom_EventScript_MaxPotion::
 	end
 
 MtSilver_1F_WaterfallRoom_EventScript_DireHit::
-	finditem ITEM_DIRE_HIT
+	finditem ITEM_SALAMENCITE
 	end
 
 MtSilver_1F_WaterfallRoom_EventScript_FullRestore::
@@ -67,7 +67,7 @@ MtSilver_1F_WaterfallRoom_EventScript_FullRestore::
 	end
 
 MtSilver_1F_WaterfallRoom_EventScript_UltraBall::
-	finditem ITEM_ULTRA_BALL
+	finditem ITEM_CHIMECHITE
 	end
 
 MtSilver_1F_WaterfallRoom_EventScript_SpellTag::

@@ -3,6 +3,8 @@ LavenderTown_SoulHouse_hns_MapScripts::
 
 LavenderTownSoulHouse_EventScript_MrFuji::
 	msgbox MrFuji_Text_Main, MSGBOX_NPC
+	giveitem ITEM_BANETTITE
+	release
 	end
 LavenderTownSoulHouse_EventScript_Lass::
 	msgbox SoulHouse_Text_Lass, MSGBOX_NPC
@@ -19,13 +21,8 @@ MrFuji_Text_Main:
 	.string "Hmm… You appear to be raising\n"
 	.string "your POKéMON in a kind and\l"
 	.string "loving manner.\p"
-	.string "POKéMON lovers come here to pay\n"
-	.string "their respects to departed\l"
-	.string "POKéMON.\p"
-	.string "Please offer condolences for the\n"
-	.string "souls of the departed POKéMON.\p"
-	.string "I'm sure that will make them\n"
-	.string "happy.$"
+	.string "Please take this Mega Stone,\n"
+	.string "I know you will use it right.$"
 
 SoulHouse_Text_Teacher:
 	.string "There are other graves of POKéMON\n"

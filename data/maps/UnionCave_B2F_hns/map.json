@@ -170,6 +170,19 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "UnionCave_B2F_EventScript_Item_HyperPotion",
       "flag": "FLAG_ITEM_UNION_CAVE_HYPERPOTION"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_STEELIX",
+      "x": 13,
+      "y": 29,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
+      "movement_range_x": 5,
+      "movement_range_y": 5,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "NULL",
+      "flag": "0"
     }
   ],
   "warp_events": [
@@ -188,7 +201,7 @@
       "x": 4,
       "y": 34,
       "elevation": 0,
-      "item": "ITEM_CALCIUM",
+      "item": "ITEM_STEELIXITE",
       "flag": "FLAG_HIDDEN_ITEM_UNIONCAVEB2F_CALCIUM"
     }
   ],

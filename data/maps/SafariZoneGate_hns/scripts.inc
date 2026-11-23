@@ -23,7 +23,7 @@ SafariZoneGate_EventScript_Silent::
 	lock
 	faceplayer
 	msgbox SafariZone_Text_SilentNPC, MSGBOX_DEFAULT
-	closemessage
+	giveitem ITEM_KANGASKHANITE
 	release
 	end
 

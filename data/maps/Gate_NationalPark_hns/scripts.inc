@@ -301,7 +301,7 @@ Route35NationalParkGate_EventScript_BC2::
 	lock
 	faceplayer
 	msgbox Route35NationalParkGate_Text_BC2, MSGBOX_DEFAULT
-	closemessage
+	giveitem ITEM_SCIZORITE
 	release
 	end
 
@@ -327,7 +327,9 @@ Route35NationalParkGate_Text_Rocker:
 	.string "last night!$"
 
 Route35NationalParkGate_Text_BC2:
-	.string "I caught a whopping SCYTHER!$"
+	.string "I caught a whopping SCYTHER!\p"
+	.string "I have extra Scizorites,\n"
+	.string "Happy to share!$"
 
 Route35NationalParkGate_Text_Beauty:
 	.string "He always wins these contests!$"

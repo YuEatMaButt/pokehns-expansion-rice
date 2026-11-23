@@ -12,5 +12,5 @@ RockTunnel_B1F_EventScript_ItemFling::
 	end
 
 RockTunnel_B1F_EventScript_Elixir::
-	finditem ITEM_ELIXIR
+	finditem ITEM_MAWILITE
 	end

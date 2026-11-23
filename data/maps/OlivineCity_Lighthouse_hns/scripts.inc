@@ -18,7 +18,7 @@ OlivineLighthouse_EventScript_Item_HyperPotion::
     end
 
 OlivineLighthouse_EventScript_Item_Protein::
-    finditem ITEM_PROTEIN
+    finditem ITEM_AMPHAROSITE
     end
 
 OlivineLighthouse_EventScript_1FSailor::

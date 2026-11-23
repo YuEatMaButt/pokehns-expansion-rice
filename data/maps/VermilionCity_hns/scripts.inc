@@ -503,7 +503,8 @@ VermilionCity_EventScript_LatiChoice::
 	special InitKantoRoamers
 	setflag FLAG_LATIOS_OR_LATIAS_ROAMING
 	msgbox VermilionCity_Text_StevenOutro, MSGBOX_DEFAULT
-	closemessage
+	giveitem ITEM_LATIOSITE
+	giveitem ITEM_LATIASITE
 	return
 
 VermilionCity_Movement_StevenWalkToPlayer:
@@ -543,7 +544,7 @@ VermilionCity_Text_StevenIntro:
 
 VermilionCity_Text_StevenOutro:
 	.string "Ah, that's right.\p"
-	.string "I must go.\n"
+	.string "Take these Mega Stones.\n"
 	.string "May our journeys cross again.$"
 
 VermilionCity_EventScript_TriggerSamson::

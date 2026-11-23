@@ -207,6 +207,6 @@ BurnedTower_B1F_EventScript_Item_Taunt::
 	end
 
 BurnedTower_B1F_EventScript_Item_UltraBall::
-	finditem ITEM_ULTRA_BALL
+	finditem ITEM_HOUNDOOMINITE
 	end
 

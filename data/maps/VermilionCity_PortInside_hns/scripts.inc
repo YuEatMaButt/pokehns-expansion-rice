@@ -5,16 +5,43 @@ VermilionPortIndoor_EventScript_Teacher::
 	msgbox VermilionPortPassage_Text_Teacher, MSGBOX_NPC
 	end
 VermilionPortIndoor_EventScript_Nerd::
-	msgbox VermilionPort_Text_SuperNerd, MSGBOX_NPC
-	end
+    lock
+    faceplayer
+    msgbox MegaStoneBundle_Text_Offer, MSGBOX_YESNO
+    goto_if_eq VAR_RESULT, NO, MegaStoneBundle_Decline
+
+    giveitem ITEM_LOPUNNITE
+    giveitem ITEM_GARCHOMPITE
+    giveitem ITEM_GARCHOMPITE_Z
+    giveitem ITEM_LUCARIONITE
+    giveitem ITEM_LUCARIONITE_Z
+    giveitem ITEM_HEATRANITE
+    giveitem ITEM_DARKRANITE
+
+    msgbox MegaStoneBundle_Text_Received, MSGBOX_DEFAULT
+    release
+    end
+
+MegaStoneBundle_Decline:
+    msgbox MegaStoneBundle_Text_Declined, MSGBOX_DEFAULT
+    release
+    end
+
 
 VermilionPortPassage_Text_Teacher:
 	.string "The FAST SHIP sails every day!$"
 
-VermilionPort_Text_SuperNerd:
-	.string "You came from JOHTO?\p"
-	.string "I hear many rare POKéMON live\n"
-	.string "over there.$"
+MegaStoneBundle_Text_Offer:
+    .string "I have a few Mega Stones for you,\n"
+    .string "I won't be here forever though.\p"
+    .string "Do you want them?$"
+
+MegaStoneBundle_Text_Received:
+    .string "Enjoy your MEGA STONES!$"
+
+MegaStoneBundle_Text_Declined:
+    .string "Perhaps another time.$"
+
 
 VermilionPort_EventScript_Sailor::
 	lock

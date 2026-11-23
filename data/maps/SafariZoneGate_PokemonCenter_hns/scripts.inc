@@ -18,7 +18,7 @@ SafariZoneGate_PokemonCenter_EventScript_NPC2::
 	lock
 	faceplayer
 	msgbox SafariZoneGate_PokemonCenter_Text_NPC2, MSGBOX_DEFAULT
-	closemessage
+	giveitem ITEM_RAICHUNITE_Y
 	release
 	end
 
@@ -36,10 +36,11 @@ SafariZoneGate_PokemonCenter_Text_NPC1:
 	.string "Wouldn't you agree?$"
 
 SafariZoneGate_PokemonCenter_Text_NPC2:
-	.string "After a long walk in the mountains to\n"
-	.string "find a POKéMON CENTER, when you're\l"
-	.string "just about to fall flat...\p"
-	.string "Then it feels like you are in paradise!$"
+	.string "I'm one of Chu Bros!\p"
+	.string "My brother is somewhere in Johto.\n"
+	.string "See if you can find him.\p"
+	.string "If you do, he'll give you a Mega Stone.\n"
+	.string "Like this one!$"
 
 SafariZoneGate_PokemonCenter_Text_SafariSong:
 	.string "Safari, safari, it is so much fun.\n"

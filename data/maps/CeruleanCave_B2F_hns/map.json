@@ -241,7 +241,7 @@
       "x": 31,
       "y": 16,
       "elevation": 0,
-      "item": "ITEM_DUSK_STONE",
+      "item": "ITEM_MEWTWONITE_Y",
       "flag": "FLAG_HIDDEN_ITEM_CERULEAN_CAVE_B2F_DUSK_STONE"
     },
     {
@@ -249,7 +249,7 @@
       "x": 39,
       "y": 7,
       "elevation": 0,
-      "item": "ITEM_ELECTIRIZER",
+      "item": "ITEM_MEWTWONITE_X",
       "flag": "FLAG_HIDDEN_ITEM_CERULEAN_CAVE_B2F_ELECTIRIZER"
     },
     {

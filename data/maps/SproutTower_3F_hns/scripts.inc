@@ -109,6 +109,7 @@ SproutTower_3F_EventScript_SageLi::
 	trainerbattle_no_intro TRAINER_LI_HNS, SproutTower_Text_SageLi_Beaten
 	msgbox SproutTower_Text_SageLi_TakeFlash, MSGBOX_DEFAULT
 	giveitem ITEM_HM_FLASH
+	giveitem ITEM_VICTREEBELITE
 	setflag FLAG_RECEIVED_HM_FLASH
 	msgbox SproutTower_Text_SageLi_FlashExplain, MSGBOX_DEFAULT
 	closemessage
@@ -203,7 +204,7 @@ SproutTower_Text_SageLi_Beaten:
 SproutTower_Text_SageLi_TakeFlash:
 	.string "You and your POKéMON should\n"
 	.string "have no problem using this move.\p"
-	.string "Take this FLASH HM.$"
+	.string "Take this FLASH HM and Mega Stone.$"
 
 SproutTower_Text_SageLi_FlashExplain:
 	.string "FLASH illuminates even the\n"

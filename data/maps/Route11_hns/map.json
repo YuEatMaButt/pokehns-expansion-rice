@@ -130,7 +130,7 @@
       "flag": "FLAG_NIGHT_POKEMON"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MEOWTH",
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MEDITITE",
       "x": 41,
       "y": 1,
       "elevation": 0,
@@ -242,7 +242,7 @@
       "x": 42,
       "y": 5,
       "elevation": 0,
-      "item": "ITEM_REVIVE",
+      "item": "ITEM_MEDICHAMITE",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE11_REVIVE"
     }
   ],

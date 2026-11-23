@@ -76,7 +76,7 @@ GoldenrodCity_DepartmentStoreBasement_EventScript_Machoke::
 	end
 
 GoldenrodCity_DepartmentStoreBasement_EventScript_MachokeMoveBoulder1::
-	msgbox GoldenrodDeptStore_Text_BlackBeltMove, MSGBOX_DEFAULT
+	msgbox GoldenrodDeptStore_Text_BlackBeltMove_1, MSGBOX_DEFAULT
 	closemessage
 	playse SE_M_STRENGTH
 	applymovement LOCALID_GOLDENROD_BOULDER1, GoldenrodCity_DepartmentStoreBasement_Movement_Boulder1
@@ -90,7 +90,7 @@ GoldenrodCity_DepartmentStoreBasement_EventScript_MachokeMoveBoulder1::
 	end
 
 GoldenrodCity_DepartmentStoreBasement_EventScript_MachokeMoveBoulder2::
-	msgbox GoldenrodDeptStore_Text_BlackBeltMove, MSGBOX_DEFAULT
+	msgbox GoldenrodDeptStore_Text_BlackBeltMove_2, MSGBOX_DEFAULT
 	closemessage
 	playse SE_M_STRENGTH
 	applymovement LOCALID_GOLDENROD_BOULDER2, GoldenrodCity_DepartmentStoreBasement_Movement_Boulder2
@@ -104,7 +104,7 @@ GoldenrodCity_DepartmentStoreBasement_EventScript_MachokeMoveBoulder2::
 	end
 
 GoldenrodCity_DepartmentStoreBasement_EventScript_MachokeMoveBoulder3::
-	msgbox GoldenrodDeptStore_Text_BlackBeltMove, MSGBOX_DEFAULT
+	msgbox GoldenrodDeptStore_Text_BlackBeltMove_3, MSGBOX_DEFAULT
 	closemessage
 	playse SE_M_STRENGTH
 	applymovement LOCALID_GOLDENROD_BOULDER3, GoldenrodCity_DepartmentStoreBasement_Movement_Boulder3
@@ -118,19 +118,19 @@ GoldenrodCity_DepartmentStoreBasement_EventScript_MachokeMoveBoulder3::
 	end
 
 GoldenrodCity_DepartmentStoreBasement_EventScript_Item_AmuletCoin::
-	finditem ITEM_AMULET_COIN
+	finditem ITEM_BLASTOISINITE
 	end
 
 GoldenrodCity_DepartmentStoreBasement_EventScript_Item_Ether::
-	finditem ITEM_ETHER
+	finditem ITEM_CHARIZARDITE_Y
 	end
 
 GoldenrodCity_DepartmentStoreBasement_EventScript_Item_UltraBall::
-	finditem ITEM_ULTRA_BALL
+	finditem ITEM_CHARIZARDITE_X
 	end
 
 GoldenrodCity_DepartmentStoreBasement_EventScript_Item_ExpShare::
-	finditem ITEM_EXP_SHARE_SMALL
+	finditem ITEM_VENUSAURITE
 	end
 
 GoldenrodCity_DepartmentStoreBasement_Movement_Machoke1:
@@ -181,8 +181,14 @@ GoldenrodCity_DepartmentStoreBasement_Movement_Boulder3:
 	step_end
 
 
-GoldenrodDeptStore_Text_BlackBeltMove:
-	.string "MACHOKE, help us move that boulder!$"
+GoldenrodDeptStore_Text_BlackBeltMove_1:
+	.string "CHARIZARD, help us move that boulder!$"
+
+GoldenrodDeptStore_Text_BlackBeltMove_2:
+	.string "BLASTOISE, help us move that boulder!$"
+
+GoldenrodDeptStore_Text_BlackBeltMove_3:
+	.string "VENUSAUR, help us move that boulder!$"
 
 GoldenrodDeptStore_Text_B1FBlackBelt1:
     .string "Hey, kid! You're holding us up!\p"

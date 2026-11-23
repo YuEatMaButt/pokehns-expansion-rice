@@ -58,8 +58,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
-      "x": 16,
-      "y": 3,
+      "x": 5,
+      "y": 15,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_NONE",
       "movement_range_x": 0,
@@ -149,7 +149,7 @@
     },
     {
       "local_id": "LOCALID_GOLDENROD_MACHOKE1",
-      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MACHOKE",
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_CHARIZARD",
       "x": 5,
       "y": 11,
       "elevation": 0,
@@ -163,7 +163,7 @@
     },
     {
       "local_id": "LOCALID_GOLDENROD_MACHOKE2",
-      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MACHOKE",
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_BLASTOISE",
       "x": 14,
       "y": 11,
       "elevation": 0,
@@ -177,7 +177,7 @@
     },
     {
       "local_id": "LOCALID_GOLDENROD_MACHOKE3",
-      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MACHOKE",
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_VENUSAUR",
       "x": 12,
       "y": 16,
       "elevation": 0,

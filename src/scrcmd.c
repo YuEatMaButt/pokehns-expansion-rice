@@ -1423,7 +1423,7 @@ bool8 ScrCmd_givenamedmon(struct ScriptContext *ctx)
     {
         species  = SPECIES_DRATINI;
         level    = 15;
-        item     = ITEM_NONE;
+        item     = ITEM_DRAGONINITE;
         nickname = NULL;
         otName   = gSaveBlock2Ptr->playerName;
 

@@ -1885,6 +1885,34 @@
     {
       "id": "MAPSEC_MT_SILVER",
       "in_hns": true
+    },
+    {
+      "id": "MAPSEC_BURNED_TOWER",
+      "in_hns": true
+    },
+    {
+      "id": "MAPSEC_DARK_CAVE",
+      "in_hns": true
+    },
+    {
+      "id": "MAPSEC_OLIVINE_LIGHTHOUSE",
+      "in_hns": true
+    },
+    {
+      "id": "MAPSEC_NATIONAL_PARK",
+      "in_hns": true
+    },
+    {
+      "id": "MAPSEC_UNION_CAVE",
+      "in_hns": true
+    },
+    {
+      "id": "MAPSEC_MT_MORTAR",
+      "in_hns": true
+    },
+    {
+      "id": "MAPSEC_ROUTE_49",
+      "in_hns": true
     }
   ],
   "hns_map_sections": [
