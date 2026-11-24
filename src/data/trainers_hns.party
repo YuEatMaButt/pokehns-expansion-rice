@@ -308,7 +308,7 @@ Tauros
 Level: 59
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Victreebel
+Victreebel @ Victreebelite
 Level: 59
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -346,7 +346,7 @@ Xatu
 Level: 60
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Alakazam
+Alakazam @ Alakazite
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -571,7 +571,7 @@ Xatu
 Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Skarmory
+Skarmory @ Skarmorite
 Level: 37
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -588,7 +588,7 @@ Murkrow
 Level: 59
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Pidgeot
+Pidgeot @ Pidgeotite
 Level: 59
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -660,7 +660,7 @@ Farfetchd
 Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Pidgeot
+Pidgeot @ Pidgeotite
 Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -707,7 +707,7 @@ Music: Hg Suspicious 1
 Double Battle: No
 AI: Check Bad Move
 
-Skarmory
+Skarmory @ Skarmorite
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -809,7 +809,7 @@ Music: Hg Girl 2
 Double Battle: No
 AI: Check Bad Move
 
-Venusaur
+Venusaur @ Venusaurite
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -834,7 +834,7 @@ Bellossom
 Level: 55
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Pidgeot
+Pidgeot @ Pidgeotite
 Level: 55
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -1019,7 +1019,7 @@ Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move
 
-Gyarados
+Gyarados @ Gyaradosite
 Level: 42
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -1040,7 +1040,7 @@ Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move
 
-Victreebel
+Victreebel @ Victreebelite
 Level: 50
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -1069,7 +1069,7 @@ Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move
 
-Pidgeot
+Pidgeot @ Pidgeotite
 Level: 37
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -1098,7 +1098,7 @@ Pidgeot
 Level: 47
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Alakazam
+Alakazam @ Alakazite
 Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -1148,7 +1148,7 @@ Sandslash
 Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Scizor
+Scizor @ Scizorite
 Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -1265,7 +1265,7 @@ Espeon
 Level: 57
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Charizard
+Charizard @ Charizardite Y
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -1387,7 +1387,7 @@ Seadra
 Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Gyarados
+Gyarados @ Gyaradosite
 Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -1467,7 +1467,7 @@ Togetic
 Level: 37
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Ampharos
+Ampharos @ Ampharosite
 Level: 37
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -1492,7 +1492,7 @@ Blastoise
 Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Raichu
+Raichu @ Raichunite X
 Level: 46
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -1521,7 +1521,7 @@ Rapidash
 Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Ampharos
+Ampharos @ Ampharosite
 Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -1546,7 +1546,7 @@ Music: Hg Girl 1
 Double Battle: No
 AI: Check Bad Move
 
-Starmie
+Starmie @ Starminite
 Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -1583,7 +1583,7 @@ Venusaur
 Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Victreebel
+Victreebel @ Victreebelite
 Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -1604,7 +1604,7 @@ Electrode
 Level: 60
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Starmie
+Starmie @ Starminite
 Level: 61
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -1625,7 +1625,7 @@ Ivysaur
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Starmie
+Starmie @ Starminite
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -1697,7 +1697,7 @@ Seadra
 Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Gyarados
+Gyarados @ Gyaradosite
 Level: 42
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -2125,7 +2125,7 @@ Pupitar
 Level: 37
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Heracross
+Heracross @ Heracronite
 Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -2294,7 +2294,7 @@ Tauros
 Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Slowbro
+Slowbro @ Slowbronite
 Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -2383,7 +2383,7 @@ Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
-Kangaskhan
+Kangaskhan @ Kangaskhanite
 Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -2633,7 +2633,7 @@ Vileplume
 Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Pinsir
+Pinsir @ Pinsirite
 Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -2861,7 +2861,7 @@ Pikachu
 Level: 57
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Ampharos
+Ampharos @ Ampharosite
 Level: 56
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -2990,7 +2990,7 @@ Music: Hg Boy 1
 Double Battle: No
 AI: Check Bad Move
 
-Beedrill
+Beedrill @ Beedrillite
 Level: 62
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -3011,7 +3011,7 @@ Beedrill
 Level: 60
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Beedrill
+Beedrill @ Beedrillite
 Level: 60
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -3113,7 +3113,7 @@ Ariados
 Level: 60
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Pinsir
+Pinsir @ Pinsirite
 Level: 62
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -3241,7 +3241,7 @@ Gyarados
 Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Gyarados
+Gyarados @ Gyaradosite
 Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -3267,7 +3267,7 @@ Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move
 
-Gyarados
+Gyarados @ Gyaradosite
 Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -3318,7 +3318,7 @@ Octillery
 Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Gyarados
+Gyarados @ Gyaradosite
 Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -3381,7 +3381,7 @@ Magikarp
 Level: 75
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Gyarados
+Gyarados @ Gyaradosite
 Level: 57
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -3406,7 +3406,7 @@ Gyarados
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Gyarados
+Gyarados @ Gyaradosite
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -3431,7 +3431,7 @@ Seaking
 Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Gyarados
+Gyarados @ Gyaradosite
 Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -3765,7 +3765,7 @@ Octillery
 Level: 59
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Gyarados
+Gyarados @ Gyaradosite
 Level: 59
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -3824,7 +3824,7 @@ Seadra
 Level: 57
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Gyarados
+Gyarados @ Gyaradosite
 Level: 57
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -3841,7 +3841,7 @@ Music: Hg Girl 1
 Double Battle: No
 AI: Check Bad Move
 
-Starmie
+Starmie @ Starminite
 Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -3926,7 +3926,7 @@ Horsea
 Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Starmie
+Starmie @ Starminite
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -4055,7 +4055,7 @@ Starmie
 Level: 62
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Starmie
+Starmie @ Starminite
 Level: 62
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -4420,7 +4420,7 @@ Magnemite
 Level: 56
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Steelix
+Steelix @ Steelixite
 Level: 56
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -4691,7 +4691,7 @@ Golem
 Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Kangaskhan
+Kangaskhan @ Kangaskhanite
 Level: 37
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -4733,7 +4733,7 @@ Dugtrio
 Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Steelix
+Steelix @ Steelixite
 Level: 48
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -4842,7 +4842,7 @@ Dugtrio
 Level: 56
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Steelix
+Steelix @ Steelixite
 Level: 56
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -5007,7 +5007,7 @@ Poliwrath
 Level: 56
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Charizard
+Charizard @ Charizardite X
 Level: 56
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -5375,7 +5375,7 @@ Machamp
 Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Steelix
+Steelix @ Steelixite
 Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -5507,7 +5507,7 @@ Music: Hg Boy 1
 Double Battle: No
 AI: Check Bad Move
 
-Alakazam
+Alakazam @ Alakazite
 Level: 60
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -5528,7 +5528,7 @@ Xatu
 Level: 55
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Starmie
+Starmie @ Starminite
 Level: 55
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -5779,7 +5779,7 @@ Music: Hg Girl 2
 Double Battle: No
 AI: Check Bad Move
 
-Ampharos
+Ampharos @ Ampharosite
 Level: 61
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -5830,7 +5830,7 @@ Nidoqueen
 Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Raichu
+Raichu @ Raichunite Y
 Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -5868,7 +5868,7 @@ Nidoqueen
 Level: 56
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Raichu
+Raichu @ Raichunite X
 Level: 56
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -6009,7 +6009,7 @@ Music: Hg Boy 1
 Double Battle: No
 AI: Check Bad Move
 
-Heracross
+Heracross @ Heracronite
 Level: 56
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -6261,7 +6261,7 @@ Tauros
 Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Raichu
+Raichu @ Raichunite X
 Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -6443,7 +6443,7 @@ Flareon
 Level: 40
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Victreebel
+Victreebel @ Victreebelite
 Level: 40
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -6464,7 +6464,7 @@ Jolteon
 Level: 40
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Victreebel
+Victreebel @ Victreebelite
 Level: 40
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -6485,7 +6485,7 @@ Vaporeon
 Level: 40
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Victreebel
+Victreebel @ Victreebelite
 Level: 40
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -6596,7 +6596,7 @@ Noctowl
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Slowbro
+Slowbro @ Slowbronite
 Level: 59
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -6698,7 +6698,7 @@ Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move
 
-Kangaskhan
+Kangaskhan @ Kangaskhanite
 Level: 60
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -6753,7 +6753,7 @@ Music: Hg Suspicious 1
 Double Battle: No
 AI: Check Bad Move
 
-Scizor
+Scizor @ Scizorite
 Level: 60
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -6984,7 +6984,7 @@ Music: Hg Girl 2
 Double Battle: Yes
 AI: Check Bad Move
 
-Victreebel
+Victreebel @ Victreebelite
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -7233,7 +7233,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Air Slash
 - Nasty Plot
 
-Pidgeot
+Pidgeot @ Pidgeotite
 Level: 65
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - TailWind
@@ -7319,7 +7319,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - U Turn
 - Night Slash
 
-Scizor
+Scizor @ Scizorite
 Level: 64
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Bullet Punch
@@ -7389,7 +7389,7 @@ AI: Basic Trainer
 Mugshot: Pink
 Items: Full Restore / Full Restore
 
-Clefable
+Clefable @ Clefablite
 Level: 63
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - MoonBlast
@@ -7473,7 +7473,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Perish Song
 - Psywave
 
-Gengar @ Sitrus Berry
+Gengar @ Gengarite
 Ability: Levitate
 Level: 25
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -7509,7 +7509,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Hypnosis
 - Headbutt
 
-Gengar @ Spell Tag
+Gengar @ Gengarite
 Ability: Levitate
 Level: 64
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -7621,7 +7621,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Shadow Ball
 - Lovely Kiss
 
-Froslass
+Froslass @ Froslassite
 Level: 64
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Shadow Ball
@@ -7758,7 +7758,7 @@ AI: Basic Trainer
 Mugshot: Yellow
 Items: Super Potion / Super Potion
 
-Skarmory
+Skarmory @ Skarmorite
 Level: 35
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Spikes
@@ -7809,7 +7809,7 @@ AI: Basic Trainer
 Mugshot: Yellow
 Items: Full Restore / Full Restore
 
-Skarmory
+Skarmory @ Skarmorite
 Level: 63
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Stealth Rock
@@ -7868,7 +7868,7 @@ AI: Basic Trainer
 Mugshot: Yellow
 Items: Full Restore / Full Restore
 
-Skarmory
+Skarmory @ Skarmorite
 Level: 35
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Spikes
@@ -7919,7 +7919,7 @@ AI: Basic Trainer
 Mugshot: Yellow
 Items: Full Restore / Full Restore
 
-Skarmory
+Skarmory @ Skarmorite
 Level: 37
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Spikes
@@ -8021,7 +8021,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Thunder Punch
 - Mach Punch
 
-Medicham
+Medicham @ Medichamite
 Level: 63
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Detect
@@ -8096,7 +8096,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Ice Punch
 - Rage Fist
 
-Pinsir
+Pinsir @ Pinsirite
 Level: 35
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Brick Break
@@ -8147,7 +8147,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Ice Punch
 - Rage Fist
 
-Pinsir
+Pinsir @ Pinsirite
 Level: 37
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Submission
@@ -8182,7 +8182,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Flamethrower
 - Dragon Tail
 
-Gyarados @ Focus Band
+Gyarados @ Gyaradosite
 Level: 43
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Bite
@@ -8233,7 +8233,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Aqua Tail
 - Dragon Rush
 
-Gyarados @ Focus Band
+Gyarados @ Gyaradosite
 Level: 63
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Crunch
@@ -8257,7 +8257,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Flamethrower
 - Dragon Claw
 
-Dragonite
+Dragonite 
 Level: 65
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Agility
@@ -8292,7 +8292,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Body Slam
 - Earthquake
 
-Aerodactyl @ Hard Stone
+Aerodactyl @ Aerodactylite
 Level: 66
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Ancient Power
@@ -8383,7 +8383,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Rain Dance
 - Reflect
 
-Starmie @ Mystic Water
+Starmie @ Starminite
 Level: 63
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Surf
@@ -8442,7 +8442,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Ice Punch
 - Submission
 
-Raichu @ Magnet
+Raichu @ Raichunite Y
 Level: 60
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Thunder
@@ -8485,7 +8485,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Grassy Terrain
 - Tickle
 
-Venusaur @ Leftovers
+Venusaur @ Venusaurite
 Level: 61
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Sunny Day
@@ -8560,7 +8560,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Future Sight
 - Power Gem
 
-Alakazam @ Twisted Spoon
+Alakazam @ Alakazite
 Level: 66
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Shadow Ball
@@ -8678,7 +8678,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Withdraw
 - Heat Wave
 
-Camerupt @ Charcoal
+Camerupt @ Cameruptite
 Level: 67
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Earth Power
@@ -8729,7 +8729,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Psychic
 - Seed Bomb
 
-Tyranitar @ Focus Band
+Tyranitar @ Tyranitarite
 Level: 68
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Stone Edge
@@ -8764,7 +8764,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Rest
 - Toxic
 
-Alakazam @ Twisted Spoon
+Alakazam @ Alakazite
 Level: 68
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Thunderbolt
@@ -8839,7 +8839,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Reflect
 - Headbutt
 
-Slowbro @ Quick Claw
+Slowbro @ Slowbronite
 Level: 49
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Curse
@@ -8866,7 +8866,7 @@ AI: Basic Trainer
 Mugshot: Pink
 Items: Full Restore / Full Restore
 
-Gardevoir
+Gardevoir @ Gardevoirite
 Level: 66
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
@@ -8933,7 +8933,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dizzy Punch
 - Thunder Punch
 
-Heracross
+Heracross @ Heracronite
 Level: 52
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Close Combat
@@ -8992,7 +8992,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hydro Pump
 - Psychic
 
-Heracross @ Quick Claw
+Heracross @ Heracronite
 Level: 67
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Close Combat
@@ -9043,7 +9043,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Baton Pass
 - Moonlight
 
-Gengar
+Gengar @ Gengarite
 Level: 53
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
@@ -9126,7 +9126,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Perish Song
 - Slash
 
-Houndoom @ Charcoal
+Houndoom @ Houndoominite
 Level: 69
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
@@ -9145,13 +9145,13 @@ AI: Basic Trainer
 Mugshot: Purple
 Items: Full Restore / Full Restore
 
-Ariados @ Kings Rock
+Beedrill @ Beedrillite
 Level: 50
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Megahorn
-- Giga Drain
-- Double Team
-- Toxic
+- U-turn
+- Poison Jab
+- Drill Run
+- Knock Off
 
 Qwilfish
 Level: 51
@@ -9295,7 +9295,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hyper Beam
 - Earthquake
 
-Dragonite @ Sitrus Berry
+Dragonite @ Dragoninite
 Level: 56
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunder
@@ -9322,7 +9322,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Edge
 - Thunderbolt
 
-Dragonite @ Sitrus Berry
+Dragonite @ Dragoninite
 Level: 68
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Iron Tail
@@ -9387,7 +9387,7 @@ Level: 68
 - Steel Wing
 - Thunder Punch
 
-Dragonite @ Sitrus Berry
+Dragonite @ Dragoninite
 Level: 75
 - Iron Tail
 - Ice Punch
@@ -9419,7 +9419,7 @@ Level: 56
 - Ice Beam
 - Dragon Breath
 
-Dragonite
+Dragonite @ Dragoninite
 Level: 60
 - Agility
 - Thunder
@@ -9537,7 +9537,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Screech
 - Bite
 
-Houndoom
+Houndoom @ Houndoominite
 Level: 39
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Flamethrower
@@ -9620,7 +9620,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Petal Blizzard
 - Poison Powder
 
-Tyranitar
+Tyranitar @ Tyranitarite
 Level: 48
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Crunch
@@ -9679,7 +9679,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Petal Blizzard
 - Body Slam
 
-Tyranitar @ Quick Claw
+Tyranitar @ Tyranitarite
 Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crunch
@@ -9730,7 +9730,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crunch
 - Sunny Day
 
-Meganium @ Miracle Seed
+Meganium @ Meganiumite
 Level: 68
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Reflect
@@ -9857,7 +9857,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Screech
 - Bite
 
-Victreebel
+Victreebel @ Victreebelite
 Level: 39
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Sludge
@@ -9940,7 +9940,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Iron Tail
 - Thunder Punch
 
-Tyranitar
+Tyranitar @ Tyranitarite
 Level: 48
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Crunch
@@ -9999,7 +9999,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Iron Tail
 - Thunder Punch
 
-Tyranitar @ Quick Claw
+Tyranitar @ Tyranitarite
 Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crunch
@@ -10058,7 +10058,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Iron Tail
 - Thunder Punch
 
-Tyranitar @ Quick Claw
+Tyranitar @ Tyranitarite
 Level: 68
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crunch
@@ -10185,7 +10185,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Sleep Powder
 - Growth
 
-Houndoom
+Houndoom @ Houndoominite
 Level: 38
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Flamethrower
@@ -10244,7 +10244,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Sleep Powder
 - Growth
 
-Houndoom
+Houndoom @ Houndoominite
 Level: 46
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Flamethrower
@@ -10319,7 +10319,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Slash
 - Earthquake
 
-Tyranitar @ Quick Claw
+Tyranitar @ Tyranitarite
 Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crunch
@@ -10370,7 +10370,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crunch
 - Double Team
 
-Feraligatr @ Scope Lens
+Feraligatr @ Feraligite
 Level: 68
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
@@ -10412,7 +10412,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Heavy Slam
 - Earthquake
 
-Charizard @ Charcoal
+Charizard @ Charizardite X
 Level: 79
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Blast
@@ -10490,7 +10490,7 @@ AI: Basic Trainer
 Mugshot: Dark Red
 Items: Full Restore / Full Restore
 
-Kangaskhan
+Kangaskhan @ Kangaskhanite
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dizzy Punch
@@ -10654,7 +10654,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Roar
 - Flamethrower
 
-Slowbro
+Slowbro @ Slowbronite
 Level: 40
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Zen Headbutt
@@ -10689,7 +10689,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Pursuit
 - Frustration
 
-Houndoom
+Houndoom @ Houndoominite
 Level: 38
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Bite
@@ -10740,7 +10740,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Roar
 - Flamethrower
 
-Slowbro
+Slowbro @ Slowbronite
 Level: 40
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Confusion
@@ -10791,7 +10791,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Roar
 - Flamethrower
 
-Slowbro
+Slowbro @ Slowbronite
 Level: 40
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Confusion
@@ -10955,7 +10955,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Stun Spore
 - Giga Drain
 
-Gyarados
+Gyarados @ Gyaradosite
 Level: 40
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Strength
@@ -11179,7 +11179,7 @@ AI: Check Bad Move / Try To Faint / Check Viability
 Butterfree
 Level: 35
 
-Beedrill
+Beedrill @ Beedrillite
 Level: 34
 
 Forretress
@@ -11200,7 +11200,7 @@ AI: Check Bad Move / Try To Faint / Check Viability
 Butterfree
 Level: 46
 
-Beedrill
+Beedrill @ Beedrillite
 Level: 45
 
 Ledian
@@ -11341,7 +11341,7 @@ Music: Hg Girl 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Victreebel
+Victreebel @ Victreebelite
 Level: 34
 
 Nidoking
@@ -11359,7 +11359,7 @@ Music: Hg Girl 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Victreebel
+Victreebel @ Victreebelite
 Level: 50
 - Sleep Powder
 - Poison Powder
@@ -11590,7 +11590,7 @@ Level: 45
 Skiploom
 Level: 45
 
-Venusaur
+Venusaur @ Venusaurite
 Level: 48
 
 === TRAINER_GINA_5_HNS ===
@@ -11616,7 +11616,7 @@ Level: 52
 - Leech Seed
 - Giga Drain
 
-Venusaur
+Venusaur @ Venusaurite
 Level: 55
 - Solar Beam
 - Razor Leaf
@@ -11759,7 +11759,7 @@ Level: 48
 Yanma
 Level: 47
 
-Scizor
+Scizor @ Scizorite
 Level: 48
 
 Pinsir
@@ -11780,7 +11780,7 @@ Level: 58
 Yanma
 Level: 56
 
-Scizor
+Scizor @ Scizorite
 Level: 57
 
 Pinsir
@@ -11903,7 +11903,7 @@ Level: 37
 - Confusion
 - Screech
 
-Ampharos
+Ampharos @ Ampharosite
 Level: 37
 - Headbutt
 - Thunder Punch
@@ -11926,7 +11926,7 @@ Level: 44
 - Psychic
 - Screech
 
-Ampharos
+Ampharos @ Ampharosite
 Level: 45
 - Headbutt
 - Thunder Punch
@@ -11949,7 +11949,7 @@ Level: 54
 - Psychic
 - Screech
 
-Ampharos
+Ampharos @ Ampharosite
 Level: 55
 - Headbutt
 - Thunder Punch
@@ -12153,7 +12153,7 @@ Music: Hg Suspicious 1
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Kangaskhan
+Kangaskhan @ Kangaskhanite
 Level: 33
 
 === TRAINER_BRENT_3_HNS ===
@@ -12213,7 +12213,7 @@ Music: Hg Girl 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Clefable
+Clefable @ Clefablite
 Level: 29
 - Encore
 - Sing
@@ -12229,7 +12229,7 @@ Music: Hg Girl 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Clefable
+Clefable @ Clefablite
 Level: 53
 - Double Edge
 - Encore
@@ -12252,7 +12252,7 @@ Music: Hg Boy 1
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Pidgeot
+Pidgeot @ Pidgeotite
 Level: 46
 
 Murkrow
@@ -12273,7 +12273,7 @@ Music: Hg Boy 1
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Pidgeot
+Pidgeot @ Pidgeotite
 Level: 55
 
 Murkrow
@@ -12344,7 +12344,7 @@ Level: 38
 - Foresight
 - Vital Throw
 
-Steelix
+Steelix @ Steelixite
 Level: 33
 - Earthquake
 - Rock Throw
@@ -12381,7 +12381,7 @@ Level: 50
 - Mud-Slap
 - Slash
 
-Steelix
+Steelix @ Steelixite
 Level: 50
 - Dig
 - Iron Tail
@@ -12403,7 +12403,7 @@ Level: 38
 Dugtrio
 Level: 38
 
-Steelix
+Steelix @ Steelixite
 Level: 38
 
 === TRAINER_ERIN_2_HNS ===
@@ -12421,7 +12421,7 @@ Level: 44
 Nidoqueen
 Level: 42
 
-Raichu
+Raichu @ Raichunite X
 Level: 42
 
 Rapidash
@@ -12450,7 +12450,7 @@ Level: 42
 - Earthquake
 - Sludge Bomb
 
-Raichu
+Raichu @ Raichunite Y
 Level: 40
 - Swift
 - Mud-Slap
@@ -12660,7 +12660,7 @@ Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Victreebel
+Victreebel @ Victreebelite
 Level: 55
 - Protect
 - Toxic
@@ -12704,7 +12704,7 @@ Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Victreebel
+Victreebel @ Victreebelite
 Level: 45
 - Protect
 - Toxic
@@ -12755,7 +12755,7 @@ Level: 50
 - Fury Attack
 - Agility
 
-Ampharos
+Ampharos @ Ampharosite
 Level: 50
 - Swift
 - Thunder Punch
@@ -12798,7 +12798,7 @@ Level: 55
 - Fury Attack
 - Agility
 
-Ampharos
+Ampharos @ Ampharosite
 Level: 55
 - Swift
 - Thunder Punch
@@ -12843,7 +12843,7 @@ Level: 44
 Pidgeot
 Level: 43
 
-Skarmory
+Skarmory @ Skarmorite
 Level: 44
 
 === TRAINER_JOSE_3_HNS ===
@@ -12867,7 +12867,7 @@ Level: 48
 Dodrio
 Level: 48
 
-Skarmory
+Skarmory @ Skarmorite
 Level: 48
 
 === TRAINER_REENA_2_HNS ===
@@ -12891,7 +12891,7 @@ Level: 48
 Electrode
 Level: 47
 
-Starmie
+Starmie @ Starminite
 Level: 49
 
 === TRAINER_REENA_3_HNS ===
@@ -12915,7 +12915,7 @@ Level: 54
 Electrode
 Level: 56
 
-Starmie
+Starmie @ Starminite
 Level: 57
 
 === TRAINER_ALEX_2_HNS ===
@@ -13023,7 +13023,7 @@ Music: Hg Suspicious 1
 Double Battle: No
 AI: Check Bad Move
 
-Scizor
+Scizor @ Scizorite
 Level: 65
 
 Aipom
@@ -13038,7 +13038,7 @@ Music: Hg Suspicious 1
 Double Battle: No
 AI: Check Bad Move
 
-Scizor
+Scizor @ Scizorite
 Level: 69
 
 Ambipom
@@ -13167,7 +13167,7 @@ Music: Hg Boy 1
 Double Battle: No
 AI: Check Bad Move
 
-Beedrill
+Beedrill @ Beedrillite
 Level: 63
 
 Butterfree
@@ -13185,7 +13185,7 @@ Music: Hg Boy 1
 Double Battle: No
 AI: Check Bad Move
 
-Beedrill
+Beedrill @ Beedrillite
 Level: 64
 
 Butterfree
@@ -13317,7 +13317,7 @@ Level: 61
 Golem
 Level: 62
 
-Aggron
+Aggron @ Aggronite
 Level: 63
 
 === TRAINER_JOEL_2_HNS ===
@@ -13380,7 +13380,7 @@ AI: Check Bad Move
 Poliwrath
 Level: 56
 
-Charizard
+Charizard @ Charizardite X
 Level: 56
 
 Weezing
@@ -13603,7 +13603,7 @@ Music: Hg Girl 1
 Double Battle: No
 AI: Check Bad Move
 
-Starmie @ Lagging Tail  
+Starmie @ Starminite  
 Ability: Analytic  
 Level: 66    
 EVs: 140 HP / 204 Atk / 104 Def / 60 SpD  
@@ -13685,7 +13685,7 @@ Level: 64
 - Toxic Spikes  
 - Rapid Spin  
 
-Gyarados  
+Gyarados @ Gyaradosite  
 Ability: Moxie  
 Level: 64 
 - Crunch  
@@ -13840,7 +13840,7 @@ IVs: 0 Atk
 - Iron Defense  
 - Quiver Dance  
 
-Pinsir @ Life Orb  
+Pinsir @ Pinsirite  
 Ability: Moxie  
 Level: 61 
 - Storm Throw  
@@ -13875,7 +13875,7 @@ Level: 63
 - Roost  
 - Tailwind  
 
-Beedrill @ Scope Lens  
+Beedrill @ Beedrillite  
 Ability: Sniper  
 Level: 65  
 - Poison Jab  
@@ -13903,7 +13903,7 @@ Music: Hg Boy 1
 Double Battle: No
 AI: Check Bad Move
 
-Pinsir @ Life Orb  
+Pinsir @ Pinsirite  
 Ability: Hyper Cutter  
 Level: 61  
 - Close Combat  
@@ -13939,7 +13939,7 @@ IVs: 0 Atk
 - Signal Beam  
 - Sleep Powder  
 
-Heracross @ Flame Orb  
+Heracross @ Heracronite  
 Ability: Guts  
 Level: 61  
 - Facade  
@@ -14028,7 +14028,7 @@ Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move
 
-Kangaskhan  
+Kangaskhan @ Kangaskhanite  
 Ability: Scrappy  
 Level: 62  
 Happiness: 254  
@@ -14106,7 +14106,7 @@ Level: 61
 - Last Resort  
 - Quick Attack  
 
-Scizor  
+Scizor @ Scizorite 
 Ability: Technician  
 Level: 61 
 - Brutal Swing  
@@ -14133,7 +14133,7 @@ Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move
 
-Mawile  
+Mawile @ Mawilite 
 Ability: Intimidate  
 Level: 62  
 - Ice Fang  
@@ -14170,7 +14170,7 @@ Music: Hg Girl 1
 Double Battle: No
 AI: Check Bad Move
 
-Skarmory  
+Skarmory @ Skarmorite 
 Ability: Keen Eye  
 Level: 61 
 - Iron Defense  
@@ -14392,7 +14392,7 @@ Adamant Nature
 - Cross Poison  
 - Double Team  
 
-Metagross @ Metal Coat  
+Metagross @ Metagrossite  
 Ability: Clear Body  
 Level: 79   
 EVs: 128 HP / 120 Atk / 4 Def / 252 SpD  
@@ -14422,7 +14422,7 @@ IVs: 0 Atk
 - Heat Wave  
 - Scorching Sands  
 
-Salamence @ Draco Plate
+Salamence @ Salamencite
 Ability: Intimidate  
 Level: 70  
 EVs: 252 Atk / 248 Spe  
@@ -14492,7 +14492,7 @@ IVs: 0 Atk
 - Volt Switch  
 - Dazzling Gleam  
 
-Blastoise (M) @ Leftovers  
+Blastoise (M) @ Blastoisinite  
 Ability: Rain Dish  
 Level: 70
 EVs: 36 HP / 252 Def / 220 SpD  
@@ -14563,7 +14563,7 @@ Adamant Nature
 - Iron Head  
 - Curse  
 
-Aggron @ Loaded Dice  
+Aggron @ Aggronite  
 Ability: Heavy Metal  
 Level: 70   
 EVs: 108 HP / 252 Atk / 28 Def / 120 SpD  
@@ -14686,7 +14686,7 @@ Level: 69
 - Mimic  
 - Roost  
 
-Pidgeot  
+Pidgeot @ Pidgeotite  
 Ability: Keen Eye  
 Level: 69  
 - Extreme Speed  
@@ -14757,7 +14757,7 @@ Level: 71
 - Hone Claws  
 - Sand Attack  
 
-Scizor @ Scope Lens  
+Scizor @ Scizorite  
 Ability: Technician  
 Level: 69  
 - Bullet Punch  
@@ -14776,7 +14776,7 @@ AI: Smart Trainer / Prediction
 Mugshot: Pink
 Items: Full Restore / Full Restore
 
-Clefable  
+Clefable @ Clefablite 
 Ability: Cute Charm  
 Level: 70   
 IVs: 0 Atk  
@@ -14881,7 +14881,7 @@ IVs: 0 Atk
 - Pain Split  
 - Shadow Ball  
 
-Gengar @ Sitrus Berry  
+Gengar @ Gengarite  
 Ability: Cursed Body  
 Level: 70 
 IVs: 0 Atk  
@@ -14909,7 +14909,7 @@ Level: 70
 - Ice Punch  
 - Mach Punch  
 
-Medicham  
+Medicham @ Medichamite 
 Ability: Pure Power  
 Level: 70 
 - Acupressure  
@@ -14960,7 +14960,7 @@ AI: Smart Trainer / Prediction
 Mugshot: Yellow
 Items: Full Restore / Full Restore
 
-Skarmory  
+Skarmory @ Skarmorite  
 Ability: Keen Eye  
 Level: 70 
 - Drill Peck  
@@ -15066,7 +15066,7 @@ Level: 71
 - Curse  
 - Ice Shard  
 
-Froslass (F)  
+Froslass (F) @ Froslassite 
 Ability: Snow Cloak  
 Level: 72
 IVs: 0 Atk  
@@ -15110,7 +15110,7 @@ Level: 70
 - Leech Seed  
 - Moonlight  
 
-Salamence  
+Salamence @ Salamencite 
 Ability: Moxie  
 Level: 71
 - Dragon Dance  
@@ -15162,7 +15162,7 @@ Level: 71
 - Crabhammer  
 - Earthquake  
 
-Aerodactyl  
+Aerodactyl @ Aerodactylite 
 Ability: Unnerve  
 Level: 72
 - Fire Fang  
@@ -15250,7 +15250,7 @@ IVs: 0 Atk
 - Rain Dance  
 - Reflect  
 
-Starmie @ Mystic Water  
+Starmie @ Starminite  
 Ability: Natural Cure  
 Level: 70
 IVs: 0 Atk  
@@ -15349,7 +15349,7 @@ IVs: 0 Atk
 - Grassy Terrain  
 - Protect  
 
-Venusaur  
+Venusaur @ Venusaurite  
 Ability: Overgrow  
 Level: 70
 IVs: 0 Atk  
@@ -15500,7 +15500,7 @@ IVs: 0 Atk
 - Encore  
 - Destiny Bond  
 
-Alakazam  
+Alakazam @ Alakazite 
 Ability: Magic Guard  
 Level: 70 
 IVs: 0 Atk  
@@ -15563,7 +15563,7 @@ Level: 70
 - Wild Charge  
 - Extreme Speed  
 
-Camerupt @ Leftovers  
+Camerupt @ Cameruptite  
 Ability: Solid Rock  
 Level: 70 
 IVs: 0 Atk  
@@ -15623,7 +15623,7 @@ Level: 70
 - Curse  
 - Thunder Punch  
 
-Blastoise @ Sitrus Berry  
+Blastoise @ Blastoisinite  
 Ability: Torrent  
 Level: 73   
 IVs: 0 Atk  
@@ -15643,7 +15643,7 @@ AI: Smart Trainer / Prediction
 Mugshot: Pink
 Items: Full Restore / Full Restore
 
-Gardevoir @ Light Clay  
+Gardevoir @ Gardevoirite  
 Ability: Trace  
 Level: 74 
 IVs: 0 Atk  
@@ -15723,15 +15723,15 @@ Level: 75
 - Swords Dance  
 - Aqua Jet  
 
-Ariados @ Blunder Policy  
+Beedrill @ Beedrillite  
 Ability: Sniper  
 Level: 76
 EVs: 252 Spe  
 Jolly Nature  
-- Sticky Web  
-- Megahorn  
-- Cross Poison  
-- Disable  
+- Poison Jab  
+- U-turn  
+- Drill Run  
+- Knock Off  
 
 Nidoking @ Life Orb  
 Ability: Sheer Force  
@@ -15793,7 +15793,7 @@ Level: 76
 - Cross Chop  
 - Body Slam  
 
-Lucario @ Life Orb  
+Lucario @ Lucarionite  
 Ability: Inner Focus  
 Level: 77  
 - Close Combat  
@@ -15869,7 +15869,7 @@ Level: 77
 - Fling  
 - Cross Chop  
 
-Houndoom  
+Houndoom @ Houndoominite 
 Ability: Unnerve  
 Level: 79  
 - Fire Blast  
@@ -15929,7 +15929,7 @@ Level: 79
 - Earthquake  
 - Swords Dance  
 
-Dragonite @ Leftovers  
+Dragonite @ Dragoninite  
 Ability: Multiscale  
 Level: 79 
 - Iron Head  
@@ -15963,7 +15963,7 @@ Level: 85
 - Rest  
 - Heavy Slam  
 
-Charizard  
+Charizard @ Charizardite X 
 Ability: Blaze  
 Level: 87  
 - Fire Blast  
@@ -16060,7 +16060,7 @@ Bold Nature
 - Mirror Coat
 - Recover
 
-Garchomp @ Yache Berry  
+Garchomp @ Garchompite  
 Ability: Rough Skin
 Level: 88  
 EVs: 6 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
@@ -16091,7 +16091,7 @@ Adamant Nature
 - Toxic
 - Curse
 
-Clefable @ Leftovers
+Clefable @ Clefablite
 Ability: Magic Guard
 Level: 86
 EVs: 252 HP / 0 Atk / 252 Def / 0 SpA / 6 SpD / 0 Spe
@@ -16162,7 +16162,7 @@ Naive Nature
 - Earthquake
 - Aerial Ace
 
-Swampert @ Leftovers
+Swampert @ Swampertite
 Ability: Torrent
 Level: 87
 EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 6 SpD / 252 Spe
