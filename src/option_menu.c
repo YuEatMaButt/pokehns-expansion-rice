@@ -206,8 +206,8 @@ static const u8 *const sChoices_OnOff[] = {
 };
 
 static const u8 *const sChoices_EncounterMode[] = {
-    COMPOUND_STRING("OVERWORLD"),
-    COMPOUND_STRING("VANILLA"),
+    COMPOUND_STRING("OVRWRLD"),
+    COMPOUND_STRING("V'NILLA"),
 };
 
 static const u8 *const sChoices_ShiftSet[] = {

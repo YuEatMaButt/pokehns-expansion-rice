@@ -37,11 +37,13 @@ NewBarkTown_House1_EventScript_AlreadyHasMegaRing::
 NewBarkTown_House1_Text_Neighbor:
 	.string "My daughter is adamant about\n"
 	.string "the wonders of Mega Evolution.\p"
-	.string "She thinks everyone should!\p"
+	.string "She thinks everyone should partake!\p"
 	.string "But then, so do I!$"
 
 NewBarkTown_House1_Text_MegaGift:
-    .string "I have something special for you.\p"
+    .string "I want to thank you for saving me\n"
+    .string "the other day.\p"
+    .string "I have something special for you. \p"
     .string "This MEGA RING will allow your POKéMON\l"
     .string "to Mega Evolve!\p"
     .string "I'm want you to have these Mega Stones\l"

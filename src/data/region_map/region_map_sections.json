@@ -1913,6 +1913,10 @@
     {
       "id": "MAPSEC_ROUTE_49",
       "in_hns": true
+    },
+    {
+      "id": "MAPSEC_SLOWPOKE_WELL",
+      "in_hns": true
     }
   ],
   "hns_map_sections": [

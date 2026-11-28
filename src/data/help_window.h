@@ -16,13 +16,13 @@ const struct HelpWindow gHelpWindowInfo[] =
     },
     [HELP_GAMESTART_WINDOW] =
     {
-        .header = COMPOUND_STRING("Information: More Options"),
-        .desc = COMPOUND_STRING("The clock can be changed from any\n"
-                                "POKéMON CENTER with no penalty.\n"
-                                "Make sure to check your BAG's KEY ITEMS\n"
-                                "and your OPTIONS MENU for even more\n"
-                                "ways to customize your experience.\n"
-                                "Enjoy!"
+        .header = COMPOUND_STRING("The previous day."),
+        .desc = COMPOUND_STRING("The neighbor was in a dire scene\n"
+                                "when a Noctowl blinded by hunger\n"
+                                "was giving chase. You, without thinking\n"
+                                "of your saftey leapt into action.\n"
+                                "Many have heard of your exploits and\n"
+                                "are eager to meet you! Have fun!"
                             ),
         .headerFont = FONT_NORMAL,
         .descFont = FONT_NORMAL,

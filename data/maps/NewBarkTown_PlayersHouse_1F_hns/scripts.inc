@@ -318,7 +318,7 @@ NewBarkTown_PlayersHouse_1F_Text_ExplainPokeGear:
 	.string "MOM: Phone numbers are stored\n"
 	.string "in memory.\p"
 	.string "Just choose a name you want to call.\n"
-	.string "I've already registered my number.\p"
+	.string "It even has the map installed already.\p"
 	.string "Gee, isn't that convenient?$"
 
 NewBarkTown_PlayersHouse_1F_Text_WearTheseRunningShoes:
@@ -339,11 +339,14 @@ NewBarkTown_PlayersHouse_1F_Text_MomHurryUpElmIsWaiting:
 
 NewBarkTown_PlayersHouse_1F_Text_MomsFriend:
 	.string "Hi, {PLAYER}!\p"
-	.string "I'm visiting!\p"
-	.string "Have you heard?\p"
-	.string "My daughter is adamant about\n"
-	.string "becoming PROF.ELM's assistant.\p"
-	.string "She really loves POKéMON!$"
+	.string "The Prof. told me about your\n"
+	.string "totally rad act of bravery!\p"
+	.string "So I figured I drop in and tell\n"
+	.string "your Mom about the Battle Frontier.\p"
+	.string "It is a premier destination for\n"
+	.string "really impressive trainers!\p"
+	.string "Maybe one day I will\n"
+	.string "see you there!$"
 
 NewBarkTown_PlayersHouse_1F_Text_MomLeaving:
 	.string "MOM: Wow, that's a cute POKéMON.\n"

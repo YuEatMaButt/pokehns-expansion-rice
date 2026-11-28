@@ -320,8 +320,8 @@ CherrygroveCity_Text_GuideGentMap:
 	.string "Here…\p"
 	.string "It's my house! Thanks for\n"
 	.string "your company.\p"
-	.string "Oh, and if you're ever lost, check\n"
-	.string "the MAP on your POKéGEAR!\p"
+	.string "Oh, and take this Dex Nav with you.\n"
+	.string "It will help finding the right species!\p"
 	.string "I wish you luck on your journey!$"
 
 CherrygroveCity_Text_DexNavUnlocked:
