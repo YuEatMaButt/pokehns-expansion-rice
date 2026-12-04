@@ -1,28 +1,34 @@
 ![HnS Logo](HnS_Logo.png)
 
-# About `pokemonHnS-expansion`
+# About `pokehns-ex`
 
 <!-- If you want to re-record or change these gifs, here are some notes that I used: https://files.catbox.moe/05001g.md -->
 <!-- TODO: Actually change these gifs, and generally update contents to convey HnS-specific information -->
 ![HnS Collage](HnS_Collage_YourAdventure.png)
 
-Pokemon Heart and Soul Generation 4 Expansion is a fork of Pokemon Heart and soul intended to add any missing generation 4 Pokemon to the game (with some small new areas for some legendaries). This fork also includes Eevee 50/50 gender split and some new alternate shiny palettes for Scizor, Garchomp, Onix, and Probopass. More alternate shinies will be added with next bug fix/update patch to bring this expansino to parity with the main HnS project.
+Pokemon Heart and Soul EX is my vision of an expanded HnS. In EX I wanted to try to make the world feel more alive than it already does. The weather will be constantly changing dependent on which region you're in. Your Mom's Castform will want to join you at some point. Pokemon will spawn in the overworld which can be toggled. To assist in your adventure the dexnav is made available. 
 
-**NOTE: This project is designed with save compatibility with HnS in mind. However, if you encounter any issues please reach out to me (nettorizo) on the HnS Discord server. **For best results please back up your HnS save and save in a Pokemon Center before attempting to play an existing HnS 2.0+ save with this romhack.** If you are already in the post game, I also recommend re-fighting the Elite Four to completely refresh legendary flags.
+MEGAS ARE AVAILABLE, find the mega stones spread throughout Johto and Kanto!
+
+Torizo's gen 4 expansion work from Lucent Crystal is included. This fork also includes Eevee 50/50 gender split and some new alternate shiny palettes for Scizor, Garchomp, Onix, and Probopass. 
+
+Another big include is Apple40Slicer's Unseen Battles.
+
+Most of gen 5-9 familes have been disabled, there are a handful of exceptions, cross-gen evos being big ones
 
 Please do not reach out for issues related to cheats, suggestions for changes, etc. If you would like to use this fork or any assets I've made for your own project, please feel free to clone this repository.
 _____________________________________________
 
-**`pokemonHnS-expansion`**, aka Pokémon Heart and Soul 2.0, is a GBA ROM hack that is both a remake of GSC and demake of HGSS, with added quality-of-life, customization, and more.  
+pokehns-ex was built on top of **`pokemonHnS-expansion`**, aka Pokémon Heart and Soul 2.0, is a GBA ROM hack that is both a remake of GSC and demake of HGSS, with added quality-of-life, customization, and more.  
 Originally built on top of [resetes12's **`Modern Emerald`**](https://github.com/resetes12/pokeemerald).  
 Now additionally built on top of [RHH's **`pokeemerald-expansion`**](https://github.com/rh-hideout/pokeemerald-expansion) GBA ROM hack base.  
 Finally, all of these projects are built on top of [pret's **`pokeemerald`**](https://github.com/pret/pokeemerald) decompilation project.
 
 > Pokémon Heart & Soul brings the classic Johto Region and its iconic story to the world of modern GBA decomp hacking. Built on Modern Emerald and pokeemerald-expansion, this project offers a fresh take on the GSC/HGSS experience, blending key aspects of the Gen 2 and Gen 4 games, while incorporating many modern QoL features, as well as some familiar mechanics from Gen 3 to Gen 9. Not only is Heart & Soul (HnS) a first-of-its-kind, fully completed, playtested, and largely faithful GSC remake / HGSS demake, it's also completely open source, and is intended to be a base for a new generation of Johto rom hacks.
 
-Unfortunately, saves from before 2.0 will not be compatible moving forward.
+Unfortunately, saves from before vanilla Heart and Soul will not be compatible. it is intended to be experienced as a new adventure.
 
-2.0.1 will be the last "official" release of Pokémon Heart and Soul, after which any bug fixes, content updates, or any propogated updates from **`pokeemerald`** or **`pokeemerald-expansion`** will only be available via community forks of the project.
+In time I will release a part 2, until then the title screen will only feature the vanilla HnS version number. 
 
 # [Features](FEATURES.md)
 
