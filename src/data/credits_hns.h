@@ -38,6 +38,7 @@ enum
     PAGE_HNS_PLAYTESTERS_20,
     PAGE_HNS_PLAYTESTERS_21,
     PAGE_HNS_PLAYTESTERS_22,
+    PAGE_HNS_EX,
     PAGE_PARAMETRIC_DESIGNERS,
     PAGE_POKEDEX_TEXT,
     PAGE_ENVIRONMENT_AND_TOOL_PROGRAMS_1,
@@ -128,7 +129,11 @@ static const u8 sCreditsText_TamamushiErika[]                  = _("Tamamushi Er
 static const u8 sCreditsText_Beliot419[]                       = _("Beliot419");
 static const u8 sCreditsText_shiningstar5022[]                 = _("shiningstar5022");
 static const u8 sCreditsText_Nettorizo[]                       = _("Nettorizo");
-static const u8 sCreditsText_Stellaria[]                       = _("Stellaria");
+static const u8 sCreditsText_Stellaria[]                       = _("Stellaria - Sprites");
+static const u8 sCreditsText_HnSEx[]                           = _("HnS-EX: YuEatMaRice");
+static const u8 sCreditsText_TheKewn01[]                      = _("TheKewn01 - OWE Contributions");
+static const u8 sCreditsText_Torizo[]                         = _("Torizo - Gen 4 Expansion");
+static const u8 sCreditsText_Apple40Slicer[]                  = _("Apple40Slicer - Unseen Battles");
 
 static const u8 sCreditsText_Engine[]                          = _("Engine");
 static const u8 sCreditsText_Pret[]                            = _("pokeemerald - Pret");
@@ -484,6 +489,12 @@ static const struct CreditsEntry sCreditsEntry_Beliot419                        
 static const struct CreditsEntry sCreditsEntry_shiningstar5022                  = {11, FALSE, sCreditsText_shiningstar5022};
 static const struct CreditsEntry sCreditsEntry_Nettorizo                        = {11, FALSE, sCreditsText_Nettorizo};
 static const struct CreditsEntry sCreditsEntry_Stellaria                        = {11, FALSE, sCreditsText_Stellaria};
+// HnS-EX
+static const struct CreditsEntry sCreditsEntry_HnSEx = {11, TRUE, sCreditsText_HnSEx};
+static const struct CreditsEntry sCreditsEntry_TheKewn01 = {11, FALSE, sCreditsText_TheKewn01};
+static const struct CreditsEntry sCreditsEntry_Torizo = {11, FALSE, sCreditsText_Torizo};
+static const struct CreditsEntry sCreditsEntry_Apple40Slicer = {11, FALSE, sCreditsText_Apple40Slicer};
+
 // Engine
 static const struct CreditsEntry sCreditsEntry_Engine                           = {8,  TRUE, sCreditsText_Engine};
 static const struct CreditsEntry sCreditsEntry_Pret                             = {11, FALSE, sCreditsText_Pret};
@@ -977,6 +988,13 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
         &sCreditsEntry_YuEatMaRice,
         &sCreditsEntry_ZenGarden550,
         &sCreditsEntry_Zero,
+    },
+    [PAGE_HNS_EX] = {
+        &sCreditsEntry_HnSEx,
+        &sCreditsEntry_TheKewn01,
+        &sCreditsEntry_Torizo,
+        &sCreditsEntry_Apple40Slicer,
+        &sCreditsEntry_Stellaria,
     },
     [PAGE_PARAMETRIC_DESIGNERS] = {
        _,

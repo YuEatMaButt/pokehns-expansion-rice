@@ -207,8 +207,8 @@ GoldenrodDeptStore_Text_B1FBlackBelt3:
 
 GoldenrodDeptStore_Text_B1FBlackBelt3After:
     .string "Oohah! Oohah!\p"
-    .string "The stuff on the ground's junk.\p"
-    .string "Take it if you want it!$"
+    .string "There may be good things on the ground.\p"
+    .string "Take anything you find if you want it!$"
 
 GoldenrodDeptStore_Text_B1FMachoke:
-    .string "MACHOKE: Maaacho!$"
+    .string "These are hard working POKéMON!$"

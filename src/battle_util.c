@@ -6385,9 +6385,8 @@ static inline u32 CalcMoveBasePower(struct BattleContext *ctx)
             basePower *= 2;
         break;
     case EFFECT_WEATHER_BALL:
-        if (ctx->weather & B_WEATHER_ANY)
-            basePower *= 2;
-        else if (GetBattlerAbility(battlerAtk) == ABILITY_MEGA_SOL)
+        if ((ctx->weather & B_WEATHER_ANY)
+         || GetBattlerAbility(battlerAtk) == ABILITY_MEGA_SOL)
             basePower *= 2;
         break;
     case EFFECT_PURSUIT:

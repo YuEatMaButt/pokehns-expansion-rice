@@ -520,7 +520,7 @@ VermilionCity_Movement_StevenWalkToPlayer:
 VermilionCity_Text_StevenIntro:
 	.string "Hi!\n"
 	.string "My name is Steven.\l"
-	.string "The Champion from the HOENN region.\p"
+	.string "Former Champion from the HOENN region.\p"
 	.string "Have we met...before?\p"
 	.string "That's not possible. \n"
 	.string "All the trainers I have battled\l"

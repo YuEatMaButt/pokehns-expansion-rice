@@ -422,10 +422,10 @@ PokemonLeague_ChampionsRoom_Text_Noisy:
     .string "{PLAYER}, could you come with me?$"
 
 PokemonLeague_ChampionsRoom_Text_MaryNoInterview:
-    .string "SCOTT: Oh, wait! The ship in Olivine\n"
+    .string "SCOTT: Oh, wait! The ship in Olivine will\n"
     .string "take you there!$"
 
 PokemonLeague_ChampionsRoom_Text_RematchMaryNoInterview:
-    .string "SCOTT: Oh, wait! The ship in Olivine\n"
+    .string "SCOTT: Oh, wait! The ship in Olivine will\n"
     .string "take you there!$"
 

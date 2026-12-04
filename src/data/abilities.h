@@ -2435,21 +2435,21 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_DRAGONIZE] =
     {
-        .name = _("Dragonize"),
+        .name = _("DRAGONIZE"),
         .description = COMPOUND_STRING("Normal moves become Dragon."),
         .aiRating = 8,
     },
 
     [ABILITY_MEGA_SOL] =
     {
-        .name = _("Mega Sol"),
+        .name = _("MEGA SOL"),
         .description = COMPOUND_STRING("Behaves like under sun."),
         .aiRating = 7,
     },
 
     [ABILITY_PIERCING_DRILL] =
     {
-        .name = _("Piercing Drill"),
+        .name = _("PIERCING DRILL"),
         .description = COMPOUND_STRING("Unimplemented."),
     },
 
@@ -2460,19 +2460,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .description = COMPOUND_STRING("No special ability."),
     },
 
-    [ABILITY_313] =
-    {
-        .name = _("-------"),
-        .description = COMPOUND_STRING("No special ability."),
-    },
-
     [ABILITY_314] =
-    {
-        .name = _("-------"),
-        .description = COMPOUND_STRING("No special ability."),
-    },
-
-    [ABILITY_MEGA_SOL] =
     {
         .name = _("-------"),
         .description = COMPOUND_STRING("No special ability."),
@@ -2492,7 +2480,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_SPICY_SPRAY] =
     {
-        .name = _("Spicy Spray"),
+        .name = _("SPICY SPRAY"),
         .description = COMPOUND_STRING("Unimplemented."),
     },
 };
