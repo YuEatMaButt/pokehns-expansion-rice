@@ -2,12 +2,12 @@ GoldenrodCity_House3_hns_MapScripts::
 	.byte 0
 
 GoldenrodCity_House3_EventScript_PokefanM::
-	lock
-	faceplayer
-	msgbox GoldenrodHappinessRater_Text_PokefanM, MSGBOX_DEFAULT
-	closemessage
-	release
-	end
+    lock
+    faceplayer
+    msgbox GoldenrodHappinessRater_Text_PokefanM, MSGBOX_DEFAULT
+    giveitem ITEM_CLEFABLITE
+    release
+    end
 
 GoldenrodCity_House3_EventScript_Twin::
 	lock
@@ -18,10 +18,12 @@ GoldenrodCity_House3_EventScript_Twin::
 	end
 
 GoldenrodHappinessRater_Text_PokefanM:
-    .string "I keep losing in battles, and my\n"
-    .string "POKéMON end up fainting…\p"
-    .string "Maybe that's why my POKéMON don't\n"
-    .string "like me much…$"
+    .string "My CLEFFA just won't evolve…\p"
+    .string "I guess it really doesn't like me\n"
+    .string "very much…\p"
+    .string "Well, I suppose I won't be needing\n"
+    .string "this CLEFABLITE anymore.\p"
+    .string "Here, you can have it!$"
 
 GoldenrodHappinessRater_Text_Twin:
     .string "When I use an item on my POKéMON,\n"

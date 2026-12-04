@@ -5,16 +5,43 @@ VermilionPortIndoor_EventScript_Teacher::
 	msgbox VermilionPortPassage_Text_Teacher, MSGBOX_NPC
 	end
 VermilionPortIndoor_EventScript_Nerd::
-	msgbox VermilionPort_Text_SuperNerd, MSGBOX_NPC
-	end
+    lock
+    faceplayer
+    msgbox MegaStoneBundle_Text_Offer, MSGBOX_YESNO
+    goto_if_eq VAR_RESULT, NO, MegaStoneBundle_Decline
+
+    giveitem ITEM_LOPUNNITE
+    giveitem ITEM_GARCHOMPITE
+    giveitem ITEM_GARCHOMPITE_Z
+    giveitem ITEM_LUCARIONITE
+    giveitem ITEM_LUCARIONITE_Z
+    giveitem ITEM_HEATRANITE
+    giveitem ITEM_DARKRANITE
+
+    msgbox MegaStoneBundle_Text_Received, MSGBOX_DEFAULT
+    release
+    end
+
+MegaStoneBundle_Decline:
+    msgbox MegaStoneBundle_Text_Declined, MSGBOX_DEFAULT
+    release
+    end
+
 
 VermilionPortPassage_Text_Teacher:
 	.string "The FAST SHIP sails every day!$"
 
-VermilionPort_Text_SuperNerd:
-	.string "You came from JOHTO?\p"
-	.string "I hear many rare POKéMON live\n"
-	.string "over there.$"
+MegaStoneBundle_Text_Offer:
+    .string "I have a few Mega Stones for you,\n"
+    .string "I won't be here forever though.\p"
+    .string "Do you want them?$"
+
+MegaStoneBundle_Text_Received:
+    .string "Enjoy your MEGA STONES!$"
+
+MegaStoneBundle_Text_Declined:
+    .string "Perhaps another time.$"
+
 
 VermilionPort_EventScript_Sailor::
 	lock
@@ -45,7 +72,8 @@ VermilionPort_EventScript_Sailor_AfterKanto::
 	case 2, VermilionPort_EventScript_ChoseBirthIsland
 	case 3, VermilionPort_EventScript_ChoseFarawayIsland
 	case 4, VermilionPort_EventScript_ChoseBattleFrontier
-	case 5, VermilionPort_EventScript_Sailor_Refused
+	case 5, VermilionPort_EventScript_ChoseOneIsland
+	case 6, VermilionPort_EventScript_Sailor_Refused
 	case MULTI_B_PRESSED, VermilionPort_EventScript_Sailor_Refused
 	release
 	end
@@ -106,6 +134,15 @@ VermilionPort_EventScript_ChoseBattleFrontier::
 	waitstate
 	release
 	end	
+
+VermilionPort_EventScript_ChoseOneIsland::
+	closemessage
+	delay 20
+	call VermilionPort_EventScript_EnterShip
+	warpsilent MAP_ONE_ISLAND_HARBOR_HNS, 8,4
+	waitstate
+	release
+	end
 
 VermilionPort_EventScript_Sailor_MaidenVoyage::
 	msgbox VermilionPort_Text_FlashTicket, MSGBOX_DEFAULT

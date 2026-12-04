@@ -2432,4 +2432,55 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .cantBeSwapped = TRUE,
         .cantBeTraced = TRUE,
     },
+
+    [ABILITY_DRAGONIZE] =
+    {
+        .name = _("DRAGONIZE"),
+        .description = COMPOUND_STRING("Normal moves become Dragon."),
+        .aiRating = 8,
+    },
+
+    [ABILITY_MEGA_SOL] =
+    {
+        .name = _("MEGA SOL"),
+        .description = COMPOUND_STRING("Behaves like under sun."),
+        .aiRating = 7,
+    },
+
+    [ABILITY_PIERCING_DRILL] =
+    {
+        .name = _("PIERCING DRILL"),
+        .description = COMPOUND_STRING("Unimplemented."),
+    },
+
+
+    [ABILITY_313] =
+    {
+        .name = _("-------"),
+        .description = COMPOUND_STRING("No special ability."),
+    },
+
+    [ABILITY_314] =
+    {
+        .name = _("-------"),
+        .description = COMPOUND_STRING("No special ability."),
+    },
+
+    [ABILITY_316] =
+    {
+        .name = _("-------"),
+        .description = COMPOUND_STRING("No special ability."),
+    },
+
+    [ABILITY_317] =
+    {
+        .name = _("-------"),
+        .description = COMPOUND_STRING("No special ability."),
+    },
+
+    [ABILITY_SPICY_SPRAY] =
+    {
+        .name = _("SPICY SPRAY"),
+        .description = COMPOUND_STRING("Unimplemented."),
+    },
 };

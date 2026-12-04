@@ -15,7 +15,7 @@
   "connections": null,
   "object_events": [
     {
-      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_SEEL",
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GLALIE",
       "x": 45,
       "y": 35,
       "elevation": 0,
@@ -41,7 +41,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_SEEL",
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_FROSLASS",
       "x": 49,
       "y": 32,
       "elevation": 0,
@@ -198,7 +198,7 @@
       "x": 45,
       "y": 11,
       "elevation": 0,
-      "item": "ITEM_ULTRA_BALL",
+      "item": "ITEM_FROSLASSITE",
       "flag": "FLAG_HIDDEN_ITEM_SEAFOAM_ISLANDS_1F_ULTRA_BALL"
     },
     {
@@ -214,7 +214,7 @@
       "x": 32,
       "y": 32,
       "elevation": 0,
-      "item": "ITEM_RARE_CANDY",
+      "item": "ITEM_GLALITITE",
       "flag": "FLAG_HIDDEN_ITEM_SEAFOAM_ISLANDS_1F_RARE_CANDY"
     }
   ],

@@ -5,7 +5,9 @@
 #include "field_weather.h"
 #include "overworld.h"
 #include "random.h"
+#include "rtc.h"
 #include "script.h"
+#include "constants/region_map_sections.h"
 #include "constants/weather.h"
 #include "constants/songs.h"
 #include "constants/rgb.h"
@@ -296,68 +298,8 @@ bool8 Drought_Finish(void)
 
 void StartDroughtWeatherBlend(void)
 {
-    CreateTask(UpdateDroughtBlend, 80);
+    // Drought no longer brightens the screen.
 }
-
-#define tState      data[0]
-#define tBlendY     data[1]
-#define tBlendDelay data[2]
-#define tWinRange   data[3]
-
-static void UpdateDroughtBlend(u8 taskId)
-{
-    struct Task *task = &gTasks[taskId];
-
-    switch (task->tState)
-    {
-    case 0:
-        task->tBlendY = 0;
-        task->tBlendDelay = 0;
-        task->tWinRange = REG_WININ;
-        SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_ALL | WININ_WIN1_ALL);
-        SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG1 | BLDCNT_TGT1_BG2 | BLDCNT_TGT1_BG3 | BLDCNT_TGT1_OBJ | BLDCNT_EFFECT_LIGHTEN);
-        SetGpuReg(REG_OFFSET_BLDY, 0);
-        task->tState++;
-        // fall through
-    case 1:
-        task->tBlendY += 3;
-        if (task->tBlendY > 16)
-            task->tBlendY = 16;
-        SetGpuReg(REG_OFFSET_BLDY, task->tBlendY);
-        if (task->tBlendY >= 16)
-            task->tState++;
-        break;
-    case 2:
-        task->tBlendDelay++;
-        if (task->tBlendDelay > 9)
-        {
-            task->tBlendDelay = 0;
-            task->tBlendY--;
-            if (task->tBlendY <= 0)
-            {
-                task->tBlendY = 0;
-                task->tState++;
-            }
-            SetGpuReg(REG_OFFSET_BLDY, task->tBlendY);
-        }
-        break;
-    case 3:
-        SetGpuReg(REG_OFFSET_BLDCNT, 0);
-        SetGpuReg(REG_OFFSET_BLDY, 0);
-        SetGpuReg(REG_OFFSET_WININ, task->tWinRange);
-        task->tState++;
-        break;
-    case 4:
-        ScriptContext_Enable();
-        DestroyTask(taskId);
-        break;
-    }
-}
-
-#undef tState
-#undef tBlendY
-#undef tBlendDelay
-#undef tWinRange
 
 //------------------------------------------------------------------------------
 // WEATHER_RAIN
@@ -1258,7 +1200,7 @@ static void UpdateThunderSound(void)
 }
 
 //------------------------------------------------------------------------------
-// WEATHER_FOG_HORIZONTAL and WEATHER_UNDERWATER
+// WEATHER_FOG_HORIZONTAL
 //------------------------------------------------------------------------------
 
 static const u16 sUnusedData[] = {0, 6, 6, 12, 18, 42, 300, 300};
@@ -2513,6 +2455,8 @@ static void CreateAbnormalWeatherTask(void)
 
 static u8 TranslateWeatherNum(u8);
 static void UpdateRainCounter(u8, u8);
+static u8 GetDynamicWeather(void);
+static const u8 *GetDynamicWeatherPool(u8 *count, u16 *poolId);
 
 void SetSavedWeather(u32 weather)
 {
@@ -2600,6 +2544,230 @@ static const u8 sWeatherCycleRoute123[WEATHER_CYCLE_LENGTH] =
     WEATHER_SUNNY,
 };
 
+#define DYNAMIC_WEATHER_POOL(pool) pool, ARRAY_COUNT(pool)
+
+struct DynamicWeatherPool
+{
+    mapsec_u16_t mapSec;
+    const u8 *weathers;
+    u8 count;
+};
+
+static const u8 sDefaultDynamicWeathers[] =
+{
+    WEATHER_SUNNY,
+    WEATHER_RAIN,
+    WEATHER_SNOW,
+    WEATHER_SANDSTORM,
+    WEATHER_VOLCANIC_ASH,
+    WEATHER_RAIN_THUNDERSTORM,
+    WEATHER_DROUGHT,
+    WEATHER_DOWNPOUR,
+    WEATHER_SHADE,
+};
+
+static const u8 sDynamicWeathers_Johto[] =
+{
+    WEATHER_SUNNY,
+    WEATHER_SUNNY,
+    WEATHER_SUNNY,
+    WEATHER_SUNNY,
+    WEATHER_DROUGHT,
+    WEATHER_DROUGHT,
+    WEATHER_RAIN,
+    WEATHER_RAIN_THUNDERSTORM,
+    WEATHER_SHADE,
+    WEATHER_DOWNPOUR,
+};
+
+static const u8 sDynamicWeathers_JCoast[] =
+{
+    WEATHER_SUNNY,
+    WEATHER_SUNNY,
+    WEATHER_SUNNY,
+    WEATHER_SUNNY,
+    WEATHER_RAIN,
+    WEATHER_RAIN_THUNDERSTORM,
+    WEATHER_SHADE,
+    WEATHER_DOWNPOUR,
+    WEATHER_DROUGHT,
+    WEATHER_DROUGHT,
+    WEATHER_DROUGHT,
+};
+
+static const u8 sDynamicWeathers_Mountains[] =
+{
+    WEATHER_SUNNY,
+    WEATHER_RAIN,
+    WEATHER_SHADE,
+    WEATHER_SNOW,
+    WEATHER_SNOW,
+    WEATHER_SNOW,
+    WEATHER_SUNNY,
+    WEATHER_SUNNY,
+    WEATHER_SUNNY,
+};
+
+static const u8 sDynamicWeathers_Kanto[] =
+{
+    WEATHER_SUNNY,
+    WEATHER_SUNNY,
+    WEATHER_SUNNY,
+    WEATHER_SUNNY,
+    WEATHER_RAIN,
+    WEATHER_RAIN_THUNDERSTORM,
+    WEATHER_SHADE,
+    WEATHER_DOWNPOUR,
+    WEATHER_DROUGHT,
+    WEATHER_SNOW,
+};
+
+static const u8 sDynamicWeathers_KCoast[] =
+{
+    WEATHER_SUNNY,
+    WEATHER_SUNNY,
+    WEATHER_SUNNY,
+    WEATHER_RAIN,
+    WEATHER_RAIN_THUNDERSTORM,
+    WEATHER_SHADE,
+    WEATHER_DOWNPOUR,
+    WEATHER_DROUGHT,
+    WEATHER_DROUGHT,
+};
+/*static const u8 sDynamicWeathers_DewfordTown[] =
+{
+    WEATHER_SUNNY,
+    WEATHER_RAIN,
+    WEATHER_RAIN_THUNDERSTORM,
+};*/
+
+static const struct DynamicWeatherPool sDynamicWeatherPools[] =
+{
+    { MAPSEC_ROUTE_27, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_NEW_BARK_TOWN, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_ROUTE_29, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_CHERRYGROVE_CITY, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_ROUTE_30, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_ROUTE_31, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_VIOLET_CITY, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_ROUTE_32, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_ROUTE_33, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_AZALEA_TOWN, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_ROUTE_34, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_GOLDENROD_CITY, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_ROUTE_35, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_NATIONAL_PARK, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_ROUTE_36, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_ROUTE_37, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_ECRUTEAK_CITY, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_ROUTE_38, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_ROUTE_42, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_MAHOGANY_TOWN, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_ROUTE_43, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+    { MAPSEC_ROUTE_44, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Johto) },
+
+    { MAPSEC_ROUTE_39, DYNAMIC_WEATHER_POOL(sDynamicWeathers_JCoast) },
+    { MAPSEC_OLIVINE_CITY, DYNAMIC_WEATHER_POOL(sDynamicWeathers_JCoast) },
+    { MAPSEC_ROUTE_40, DYNAMIC_WEATHER_POOL(sDynamicWeathers_JCoast) },
+    { MAPSEC_ROUTE_41, DYNAMIC_WEATHER_POOL(sDynamicWeathers_JCoast) },
+    { MAPSEC_CIANWOOD_CITY, DYNAMIC_WEATHER_POOL(sDynamicWeathers_JCoast) },
+    { MAPSEC_ROUTE_47, DYNAMIC_WEATHER_POOL(sDynamicWeathers_JCoast) },
+    { MAPSEC_ROUTE_48, DYNAMIC_WEATHER_POOL(sDynamicWeathers_JCoast) },
+
+    { MAPSEC_BLACKTHORN_CITY, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Mountains) },
+    { MAPSEC_ROUTE_45, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Mountains) },
+    { MAPSEC_ROUTE_46, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Mountains) },
+    { MAPSEC_ROUTE_26, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Mountains) },
+    { MAPSEC_ROUTE_28, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Mountains) },
+    { MAPSEC_ROUTE_22, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Mountains) },
+    { MAPSEC_VIRIDIAN_CITY, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Mountains) },
+    { MAPSEC_ROUTE_2, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Mountains) },
+    { MAPSEC_PEWTER_CITY, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Mountains) },
+    { MAPSEC_ROUTE_3, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Mountains) },
+    { MAPSEC_ROUTE_4, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Mountains) },
+    { MAPSEC_ROUTE_1, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Mountains) },
+
+    { MAPSEC_CERULEAN_CITY, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Kanto) },
+    { MAPSEC_ROUTE_24, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Kanto) },
+    { MAPSEC_ROUTE_25, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Kanto) },
+    { MAPSEC_ROUTE_9, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Kanto) },
+    { MAPSEC_ROUTE_10, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Kanto) },
+    { MAPSEC_LAVENDER_TOWN, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Kanto) },
+    { MAPSEC_ROUTE_8, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Kanto) },
+    { MAPSEC_SAFFRON_CITY, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Kanto) },
+    { MAPSEC_ROUTE_6, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Kanto) },
+    { MAPSEC_ROUTE_7, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Kanto) },
+    { MAPSEC_CELADON_CITY, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Kanto) },
+    { MAPSEC_ROUTE_5, DYNAMIC_WEATHER_POOL(sDynamicWeathers_Kanto) },
+
+    { MAPSEC_PALLET_TOWN, DYNAMIC_WEATHER_POOL(sDynamicWeathers_KCoast) },
+    { MAPSEC_ROUTE_21, DYNAMIC_WEATHER_POOL(sDynamicWeathers_KCoast) },
+    { MAPSEC_CINNABAR_ISLAND, DYNAMIC_WEATHER_POOL(sDynamicWeathers_KCoast) },
+    { MAPSEC_ROUTE_20, DYNAMIC_WEATHER_POOL(sDynamicWeathers_KCoast) },
+    { MAPSEC_ROUTE_19, DYNAMIC_WEATHER_POOL(sDynamicWeathers_KCoast) },
+    { MAPSEC_FUCHSIA_CITY, DYNAMIC_WEATHER_POOL(sDynamicWeathers_KCoast) },
+    { MAPSEC_ROUTE_18, DYNAMIC_WEATHER_POOL(sDynamicWeathers_KCoast) },
+    { MAPSEC_ROUTE_17, DYNAMIC_WEATHER_POOL(sDynamicWeathers_KCoast) },
+    { MAPSEC_ROUTE_16, DYNAMIC_WEATHER_POOL(sDynamicWeathers_KCoast) },
+    { MAPSEC_ROUTE_15, DYNAMIC_WEATHER_POOL(sDynamicWeathers_KCoast) },
+    { MAPSEC_ROUTE_14, DYNAMIC_WEATHER_POOL(sDynamicWeathers_KCoast) },
+    { MAPSEC_ROUTE_13, DYNAMIC_WEATHER_POOL(sDynamicWeathers_KCoast) },
+    { MAPSEC_ROUTE_12, DYNAMIC_WEATHER_POOL(sDynamicWeathers_KCoast) },
+    { MAPSEC_ROUTE_11, DYNAMIC_WEATHER_POOL(sDynamicWeathers_KCoast) },
+    { MAPSEC_VERMILION_CITY, DYNAMIC_WEATHER_POOL(sDynamicWeathers_KCoast) },
+};
+
+
+static const u8 *GetDynamicWeatherPool(u8 *count, u16 *poolId)
+{
+    u16 mapSec = gMapHeader.regionMapSectionId;
+
+    for (u32 i = 0; i < ARRAY_COUNT(sDynamicWeatherPools); i++)
+    {
+        if (sDynamicWeatherPools[i].mapSec == mapSec
+         && sDynamicWeatherPools[i].count != 0)
+        {
+            *count = sDynamicWeatherPools[i].count;
+
+            for (u32 j = 0; j <= i; j++)
+            {
+                if (sDynamicWeatherPools[j].weathers == sDynamicWeatherPools[i].weathers)
+                {
+                    *poolId = j + 1;
+                    break;
+                }
+            }
+
+            return sDynamicWeatherPools[i].weathers;
+        }
+    }
+
+    *count = ARRAY_COUNT(sDefaultDynamicWeathers);
+    *poolId = 0;
+    return sDefaultDynamicWeathers;
+}
+
+static u8 GetDynamicWeather(void)
+{
+    u8 count;
+    u16 poolId = 0;
+    const u8 *weathers = GetDynamicWeatherPool(&count, &poolId);
+    struct SiiRtcInfo rtc;
+    u32 seed;
+    rng_value_t localRngState;
+
+    if (count == 0)
+        return WEATHER_NONE;
+
+    RtcGetInfo(&rtc);
+    seed = (u32)RtcGetDayCount(&rtc) * 24 + ConvertBcdToBinary(rtc.hour);
+    seed = seed * 31 + poolId;
+
+    localRngState = LocalRandomSeed(seed);
+
+    return weathers[LocalRandom32(&localRngState) % count];
+}
+
 static u8 TranslateWeatherNum(u8 weather)
 {
     switch (weather)
@@ -2614,7 +2782,6 @@ static u8 TranslateWeatherNum(u8 weather)
     case WEATHER_VOLCANIC_ASH:       return WEATHER_VOLCANIC_ASH;
     case WEATHER_SANDSTORM:          return WEATHER_SANDSTORM;
     case WEATHER_FOG_DIAGONAL:       return WEATHER_FOG_DIAGONAL;
-    case WEATHER_UNDERWATER:         return WEATHER_UNDERWATER;
     case WEATHER_SHADE:              return WEATHER_SHADE;
     case WEATHER_DROUGHT:            return WEATHER_DROUGHT;
     case WEATHER_DOWNPOUR:           return WEATHER_DOWNPOUR;
@@ -2623,6 +2790,7 @@ static u8 TranslateWeatherNum(u8 weather)
     case WEATHER_LEAVES:             return WEATHER_LEAVES;
     case WEATHER_ROUTE119_CYCLE:     return sWeatherCycleRoute119[gSaveBlock1Ptr->weatherCycleStage];
     case WEATHER_ROUTE123_CYCLE:     return sWeatherCycleRoute123[gSaveBlock1Ptr->weatherCycleStage];
+    case WEATHER_DYNAMIC:            return GetDynamicWeather();
     default:                         return WEATHER_NONE;
     }
 }

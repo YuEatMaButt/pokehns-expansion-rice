@@ -21,6 +21,17 @@
     "gMapGroup_IndoorSaffron_Hns",
     "gMapGroup_IndoorFuchsia_Hns",
     "gMapGroup_IndoorCinnabar_Hns",
+    "gMapGroup_SeviiDungeons_Hns",
+    "gMapGroup_IndoorOneIsland_Hns",
+    "gMapGroup_IndoorTwoIsland_Hns",
+    "gMapGroup_IndoorThreeIsland_Hns",
+    "gMapGroup_IndoorFourIsland_Hns",
+    "gMapGroup_IndoorTwoIslandRoute_Hns",
+    "gMapGroup_IndoorFiveIsland_Hns",
+    "gMapGroup_IndoorSixIsland_Hns",
+    "gMapGroup_IndoorSixIslandRoute_Hns",
+    "gMapGroup_IndoorSevenIsland_Hns",
+    "gMapGroup_IndoorSevenIslandRoute_Hns",
     "gMapGroup_IndoorIndigo_Hns",
     "gMapGroup_IndoorJohtoRoutes_Hns",
     "gMapGroup_IndoorKantoRoutes_Hns",
@@ -178,7 +189,29 @@
     "Route26_hns",
     "Route26North_hns",
     "Route27_hns",
-    "Route28_hns"
+    "Route28_hns",
+    "OneIsland_hns",
+    "OneIsland_KindleRoad_hns",
+    "OneIsland_TreasureBeach_hns",
+    "TwoIsland_hns",
+    "TwoIsland_CapeBrink_hns",
+    "FourIsland_hns",
+    "FiveIsland_hns",
+    "ThreeIsland_BerryForest_hns",
+    "ThreeIsland_BondBridge_hns",
+    "ThreeIsland_DunsparceTunnel_hns",
+    "ThreeIsland_Port_hns",
+    "ThreeIsland_hns",
+    "SixIsland_hns",
+    "SixIsland_OutcastIsland_hns",
+    "SixIsland_GreenPath_hns",
+    "SixIsland_WaterPath_hns",
+    "SixIsland_RuinValley_hns",
+    "SevenIsland_hns",
+    "SevenIsland_TrainerTower_hns",
+    "SevenIsland_SevaultCanyon_Entrance_hns",
+    "SevenIsland_SevaultCanyon_hns",
+    "SevenIsland_TanobyRuins_hns"
   ],
   "gMapGroup_IndoorNewBark_Hns": [
     "NewBarkTown_Lab_hns",
@@ -382,6 +415,96 @@
   "gMapGroup_IndoorCinnabar_Hns": [
     "CinnabarIsland_PokemonCenter_hns"
   ],
+  "gMapGroup_SeviiDungeons_Hns": [
+    "FiveIsland_LostCave_Entrance_hns",
+    "FiveIsland_LostCave_Room1_hns",
+    "FiveIsland_LostCave_Room2_hns",
+    "FiveIsland_LostCave_Room3_hns",
+    "FiveIsland_LostCave_Room4_hns",
+    "FiveIsland_LostCave_Room5_hns",
+    "FiveIsland_LostCave_Room6_hns",
+    "FiveIsland_LostCave_Room7_hns",
+    "FiveIsland_LostCave_Room8_hns",
+    "FiveIsland_LostCave_Room9_hns",
+    "FiveIsland_LostCave_Room10_hns",
+    "FiveIsland_LostCave_Room11_hns",
+    "FiveIsland_LostCave_Room12_hns",
+    "FiveIsland_LostCave_Room13_hns",
+    "FiveIsland_LostCave_Room14_hns",
+    "FiveIsland_Meadow_hns",
+    "FiveIsland_MemorialPillar_hns",
+    "FiveIsland_WaterLabyrinth_hns"
+  ],
+  "gMapGroup_IndoorOneIsland_Hns": [
+    "OneIsland_Harbor_hns",
+    "OneIsland_House1_hns",
+    "OneIsland_House2_hns",
+    "OneIsland_KindleRoad_EmberSpa_hns",
+    "OneIsland_PokemonCenter_1F_hns",
+    "OneIsland_PokemonCenter_2F_hns"
+  ],
+  "gMapGroup_IndoorTwoIsland_Hns": [
+    "TwoIsland_JoyfulGameCorner_hns",
+    "TwoIsland_House_hns",
+    "TwoIsland_PokemonCenter_1F_hns",
+    "TwoIsland_PokemonCenter_2F_hns",
+    "TwoIsland_Harbor_hns"
+  ],
+  "gMapGroup_IndoorThreeIsland_Hns": [
+    "ThreeIsland_Harbor_hns",
+    "ThreeIsland_House1_hns",
+    "ThreeIsland_House2_hns",
+    "ThreeIsland_House3_hns",
+    "ThreeIsland_House4_hns",
+    "ThreeIsland_House5_hns",
+    "ThreeIsland_Mart_hns",
+    "ThreeIsland_PokemonCenter_1F_hns",
+    "ThreeIsland_PokemonCenter_2F_hns"
+  ],
+  "gMapGroup_IndoorFourIsland_Hns": [
+    "FourIsland_Harbor_hns",
+    "FourIsland_House1_hns",
+    "FourIsland_House2_hns",
+    "FourIsland_PokemonCenter_1F_hns",
+    "FourIsland_PokemonCenter_2F_hns",
+    "FourIsland_LoreleisHouse_hns",
+    "FourIsland_Mart_hns",
+    "FourIsland_PokemonDayCare_hns"
+  ],
+  "gMapGroup_IndoorTwoIslandRoute_Hns": [
+    "TwoIsland_CapeBrink_House_hns"
+  ],
+  "gMapGroup_IndoorFiveIsland_Hns": [
+    "FiveIsland_Harbor_hns",
+    "FiveIsland_House1_hns",
+    "FiveIsland_House2_hns",
+    "FiveIsland_PokemonCenter_1F_hns",
+    "FiveIsland_ResortGorgeous_hns",
+    "FiveIsland_ResortGorgeous_House_hns",
+    "FiveIsland_RocketWarehouse_hns"
+  ],
+  "gMapGroup_IndoorSixIsland_Hns": [
+    "SixIsland_Harbor_hns",
+    "SixIsland_House_hns",
+    "SixIsland_Mart_hns",
+    "SixIsland_PokemonCenter_1F_hns",
+    "SixIsland_PokemonCenter_2F_hns"
+  ],
+  "gMapGroup_IndoorSixIslandRoute_Hns": [
+    "SixIsland_WaterPath_House1_hns",
+    "SixIsland_WaterPath_House2_hns"
+  ],
+  "gMapGroup_IndoorSevenIsland_Hns": [
+    "SevenIsland_House_Room1_hns",
+    "SevenIsland_House_Room2_hns",
+    "SevenIsland_Mart_hns",
+    "SevenIsland_PokemonCenter_1F_hns",
+    "SevenIsland_PokemonCenter_2F_hns",
+    "SevenIsland_Harbor_hns"
+  ],
+  "gMapGroup_IndoorSevenIslandRoute_Hns": [
+    "SevenIsland_SevaultCanyon_House_hns"
+  ],
   "gMapGroup_IndoorIndigo_Hns": [
     "IndigoPlateau_PokemonCenter_hns",
     "PokemonLeague_WillsRoom_hns",
@@ -549,7 +672,19 @@
     "RuinsOfAlph_WordsRoom2_hns",
     "RuinsOfAlph_WordsRoom3_hns",
     "RuinsOfAlph_WordsRoom4_hns",
-    "Route19_Cave_hns"
+    "Route19_Cave_hns",
+    "NationalPark_Meadow_hns",
+    "AbandonedHouse_Main_hns",
+    "AbandonedHouse_TVRoom_hns",
+    "AbandonedHouse_Bedroom_hns",
+    "AbandonedHouse_Dream_hns",
+    "AbandonedHouse_Nightmare_hns",
+    "LakeOfRageLowTide_Cave_hns",
+    "MtMortar_B2F_hns",
+    "FourIsland_IcefallCave_1F_hns",
+    "FourIsland_IcefallCave_B1F_hns",
+    "FourIsland_IcefallCave_Back_hns",
+    "FourIsland_IcefallCave_Entrance_hns"
   ],
   "gMapGrouop_OutdoorAlola_Hns": [
     "PoniIsle_hns",
@@ -711,7 +846,23 @@
     "FuchsiaCity_SafariZoneBeach_hns",
     "FuchsiaCity_SafariZoneBrush_hns",
     "FuchsiaCity_SafariZoneMountain_hns",
-    "FuchsiaCity_SafariZoneCave_hns"
+    "FuchsiaCity_SafariZoneCave_hns",
+    "SixIsland_DottedHole_1F_hns",
+    "SixIsland_DottedHole_B1F_hns",
+    "SixIsland_DottedHole_B2F_hns",
+    "SixIsland_DottedHole_B3F_hns",
+    "SixIsland_DottedHole_B4F_hns",
+    "SixIsland_DottedHole_SapphireRoom_hns",
+    "SixIsland_PatternBush_hns",
+    "SixIsland_AlteringCave_hns",
+    "SevenIsland_TanobyRuins_MoneanChamber_hns",
+    "SevenIsland_TanobyRuins_LiptooChamber_hns",
+    "SevenIsland_TanobyRuins_WeepthChamber_hns",
+    "SevenIsland_TanobyRuins_DilfordChamber_hns",
+    "SevenIsland_TanobyRuins_ScufibChamber_hns",
+    "SevenIsland_TanobyRuins_RixyChamber_hns",
+    "SevenIsland_TanobyRuins_ViapoisChamber_hns",
+    "SevenIsland_SevaultCanyon_TanobyKey_hns"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",

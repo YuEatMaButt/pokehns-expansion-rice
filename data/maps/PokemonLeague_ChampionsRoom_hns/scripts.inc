@@ -373,7 +373,7 @@ PokemonLeague_ChampionsRoom_Text_BattleAfter:
     .string "grow strong with your POKéMON.$"
 
 PokemonLeague_ChampionsRoom_Text_MaryOhNoOak:
-    .string "MARY: Oh, no! It's all over!\p"
+    .string "SCOTT: Oh, no! It's all over!\p"
     .string "PROF.OAK, if you weren't so slow…$"
 
 PokemonLeague_ChampionsRoom_Text_OakCongratulations:
@@ -409,12 +409,12 @@ PokemonLeague_ChampionsRoom_Text_RematchOakCongratulations:
     .string "{PLAYER}!$"
 
 PokemonLeague_ChampionsRoom_Text_MaryInterview:
-    .string "MARY: Let's interview the brand new\n"
-    .string "JOHTO CHAMPION!$"
+    .string "SCOTT: The Battle Frontier would be\n"
+    .string "honored to host the JOHTO CHAMPION!$"
 
 PokemonLeague_ChampionsRoom_Text_RematchMaryInterview:
-    .string "MARY: Let's interview the brand new\n"
-    .string "KANTO CHAMPION!$"
+    .string "SCOTT: The Battle Frontier would be\n"
+    .string "honored to host the KANTO CHAMPION!$"
 
 PokemonLeague_ChampionsRoom_Text_Noisy:
     .string "LANCE: This is getting to be a bit\n"
@@ -422,10 +422,10 @@ PokemonLeague_ChampionsRoom_Text_Noisy:
     .string "{PLAYER}, could you come with me?$"
 
 PokemonLeague_ChampionsRoom_Text_MaryNoInterview:
-    .string "MARY: Oh, wait! We haven't done\n"
-    .string "the interview!$"
+    .string "SCOTT: Oh, wait! The ship in Olivine will\n"
+    .string "take you there!$"
 
 PokemonLeague_ChampionsRoom_Text_RematchMaryNoInterview:
-    .string "MARY: Come on! You can't blow off\n"
-    .string "the interview AGAIN!$"
+    .string "SCOTT: Oh, wait! The ship in Olivine will\n"
+    .string "take you there!$"
 

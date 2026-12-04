@@ -78,10 +78,11 @@ RadioTowerBasement_Text_GruntM15Seen:
 
 RadioTowerBasement_Text_GruntM15Beaten:
     .string "Hyuck-hyuck-hyuck! You're so good!\p"
-    .string "This TEAM ROCKET thing is just\n"
-    .string "a job, but I can see it hurts others.\p"
-    .string "That's it, I'm leaving.\p"
-    .string "Thank you so much. Sorry GIOVANNI!$"
+    .string "These TEAM ROCKET EXECS have proved\n"
+    .string "incompetent time and time again.\p"
+    .string "That's it, I'm leaving,\n" 
+    .string "I swear this though,\p"
+    .string "YOU HAVE NOT SEEN THE LAST OF ME!$"
 
 RadioTowerBasement_Text_GruntM15After:
     .string "Hyuck-hyuck-hyuck! That was a blast!\n"

@@ -75,6 +75,7 @@ CherryGroveCity_EventScript_TriggerGent_Bottom::
 CherryGroveCity_EventScript_TriggerGent_Cancel::
 	msgbox CherrygroveCity_Text_GuideGentDecline, MSGBOX_DEFAULT
 	closemessage
+    clearflag FLAG_HIDE_CHERRYGROVE_GUIDE_GENT_HOUSE
 	setvar VAR_CHERRYGROVE_CITY_STATE, 1 @ CHANGE THIS TO 1 LATER
 	release
 	end
@@ -126,6 +127,10 @@ CherryGroveCity_EventScript_GentTour::
 	clearflag FLAG_HIDE_CHERRYGROVE_GUIDE_GENT_HOUSE
 	setflag FLAG_HIDE_GUIDE_GENT_CHERRYGROVE
 	setvar VAR_CHERRYGROVE_CITY_STATE, 1
+	goto_if_set FLAG_DEXNAV_GET, CherryGroveCity_EventScript_GentTour_DexNavDone
+	setflag FLAG_DEXNAV_GET
+	msgbox CherrygroveCity_Text_DexNavUnlocked, MSGBOX_DEFAULT
+CherryGroveCity_EventScript_GentTour_DexNavDone::
 	fadedefaultbgm
 	release
 	end
@@ -315,9 +320,14 @@ CherrygroveCity_Text_GuideGentMap:
 	.string "Here…\p"
 	.string "It's my house! Thanks for\n"
 	.string "your company.\p"
-	.string "Oh, and if you're ever lost, check\n"
-	.string "the MAP on your POKéGEAR!\p"
+	.string "Oh, and take this Dex Nav with you.\n"
+	.string "It will help finding the right species!\p"
 	.string "I wish you luck on your journey!$"
+
+CherrygroveCity_Text_DexNavUnlocked:
+	.string "The DEX NAV is now available!\p"
+	.string "You can access it from the\n"
+	.string "START menu.$"
 
 CherrygroveCity_Text_GuideGentDecline:
 	.string "Oh… It's something I enjoy\n"
@@ -570,3 +580,30 @@ CherryGroveCity_Movement_Silver_Leave2:
 	walk_fast_left
 	walk_fast_left
 	step_end
+
+
+CherryGroveCity_EventScript_Pidgeot::
+    lock
+    faceplayer
+    setvar VAR_0x8004, 0
+    specialvar VAR_RESULT, ScriptGetPartyMonSpecies
+    goto_if_eq VAR_RESULT, SPECIES_PIDGEY, CherryGroveCity_EventScript_PidgeotReward
+    goto_if_eq VAR_RESULT, SPECIES_PIDGEOTTO, CherryGroveCity_EventScript_PidgeotReward
+    goto_if_eq VAR_RESULT, SPECIES_PIDGEOT, CherryGroveCity_EventScript_PidgeotReward
+    msgbox CherryGroveCity_Text_PidgeotNoMatch, MSGBOX_DEFAULT
+    release
+    end
+
+CherryGroveCity_EventScript_PidgeotReward::
+    giveitem ITEM_PIDGEOTITE
+    goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+    msgbox CherryGroveCity_Text_PidgeotReward, MSGBOX_DEFAULT
+    release
+    end
+
+CherryGroveCity_Text_PidgeotNoMatch:
+    .string "PIDGEOT seems interested in your\n"
+    .string "POKéMON, but it doesn't react.$"
+
+CherryGroveCity_Text_PidgeotReward:
+    .string "PIDGEOT is impressed by your bond!$"

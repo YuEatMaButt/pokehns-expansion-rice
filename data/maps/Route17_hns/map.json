@@ -5,7 +5,7 @@
   "music": "MUS_HG_CYCLING",
   "region_map_section": "MAPSEC_ROUTE_17",
   "requires_flash": false,
-  "weather": "WEATHER_RAIN",
+  "weather": "WEATHER_DYNAMIC",
   "map_type": "MAP_TYPE_ROUTE",
   "allow_cycling": true,
   "allow_escaping": false,
@@ -323,6 +323,19 @@
       "trainer_sight_or_berry_tree_id": "4",
       "script": "NULL",
       "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MANECTRIC",
+      "x": 28,
+      "y": 2,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WANDER_UP_AND_DOWN",
+      "movement_range_x": 4,
+      "movement_range_y": 4,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "NULL",
+      "flag": "0"
     }
   ],
   "warp_events": [],
@@ -333,7 +346,7 @@
       "x": 16,
       "y": 156,
       "elevation": 0,
-      "item": "ITEM_MAX_ETHER",
+      "item": "ITEM_MANECTITE",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE17_MAX_ETHER_HNS"
     },
     {

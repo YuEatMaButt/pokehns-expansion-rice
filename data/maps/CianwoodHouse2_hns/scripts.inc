@@ -21,7 +21,7 @@ CianwoodHouse2_EventScript_Twin::
 	lock
 	faceplayer
 	msgbox CianwoodCity_Text_LugiaHouseTwin, MSGBOX_DEFAULT
-	closemessage
+	giveitem ITEM_STARMINITE
 	release
 	end
 	
@@ -39,8 +39,8 @@ CianwoodCity_Text_LugiaHouseLass:
 	.string "the creature.$"
 
 CianwoodCity_Text_LugiaHouseTwin:
-	.string "I've heard that the whirlpools\n"
-	.string "around the islands are caused by\l"
-	.string "the sea creature.\p"
-	.string "You might need a special move\n"
-	.string "to get past them.$"
+	.string "I really like STARMIE!\p"
+	.string "I have an extra STARMINITE, but\l"
+	.string "you look like you could make\l"
+	.string "better use of it than me!\p"
+	.string "Here, take care of it!$"

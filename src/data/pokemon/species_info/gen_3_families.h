@@ -4436,6 +4436,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .backAnimId = BACK_ANIM_V_SHAKE_H_SLIDE,
         .palette = gMonPalette_Probopass,
         .shinyPalette = gMonShinyPalette_Probopass,
+        .shinyPaletteModern = gMonShinyPaletteModern_Probopass,
         .iconSprite = gMonIcon_Probopass,
         .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
@@ -4448,7 +4449,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
             TRACKS_FOOT,
             sAnimTable_Following,
             gOverworldPalette_Probopass,
-            gShinyOverworldPalette_Probopass
+            gShinyOverworldPalette_Probopass,
+            gShinyModernOverworldPalette_Probopass
         )
         .levelUpLearnset = sProbopassLevelUpLearnset,
         .teachableLearnset = sProbopassTeachableLearnset,
@@ -10391,7 +10393,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
-        .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_NONE },
+        .abilities = { ABILITY_LEVITATE, ABILITY_LEVITATE, ABILITY_LEVITATE },
         .bodyColor = BODY_COLOR_BLUE,
         .speciesName = _("CHIMECHO"),
     #if P_MODIFIED_MEGA_CRIES
@@ -10975,7 +10977,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY, EGG_GROUP_MINERAL),
-        .abilities = { ABILITY_SNOW_CLOAK, ABILITY_NONE, ABILITY_CURSED_BODY },
+        .abilities = { ABILITY_SNOW_WARNING, ABILITY_SNOW_WARNING, ABILITY_SNOW_WARNING },
         .bodyColor = BODY_COLOR_WHITE,
         .speciesName = _("FROSLASS"),
     #if P_MODIFIED_MEGA_CRIES
@@ -12498,6 +12500,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .expYield = 211,
     #endif
         .evYield_SpDefense = 3,
+        .itemRare = ITEM_SOUL_DEW,
         .genderRatio = MON_FEMALE,
         .eggCycles = 120,
         .friendship = 90,
@@ -12658,6 +12661,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .expYield = 211,
     #endif
         .evYield_SpAttack = 3,
+        .itemRare = ITEM_SOUL_DEW,
         .genderRatio = MON_MALE,
         .eggCycles = 120,
         .friendship = 90,

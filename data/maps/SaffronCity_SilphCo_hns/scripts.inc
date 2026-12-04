@@ -59,7 +59,9 @@ SaffronCity_SilphCo_EventScript_MudkipChosen::
 
 SaffronCity_SilphCo_EventScript_AfterStarterGiven::
 	msgbox SaffronCity_SilphCo_Text_Steven4, MSGBOX_DEFAULT
-	closemessage
+	giveitem ITEM_SCEPTILITE
+	giveitem ITEM_BLAZIKENITE
+	giveitem ITEM_SWAMPERTITE
 	call_if_eq VAR_FACING, DIR_NORTH, SaffronCity_SilphCo_EventScript_PlayerMove
 	applymovement LOCALID_SILPHCO_STEVEN, SaffronCity_SilphCo_Movement_StevenLeave
 	waitmovement 0
@@ -114,7 +116,9 @@ SaffronCity_SilphCo_Text_Steven3:
 	.string "{STR_VAR_1}!$"
 SaffronCity_SilphCo_Text_Steven4:
 	.string "Take good care of it. Your caring\n"
-	.string "for it will make me very happy.$"
+	.string "for it will make me very happy.\p"
+	.string "Take these Mega Stones as well.\n"
+	.string "I know you can make good use of them.$"
 
 SaffronCity_SilphCo_EventScript_Receptionist::
 	msgbox SilphCo_Text_Receptionist, MSGBOX_NPC

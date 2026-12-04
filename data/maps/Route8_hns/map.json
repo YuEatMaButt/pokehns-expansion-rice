@@ -5,7 +5,7 @@
   "music": "MUS_HG_ROUTE3",
   "region_map_section": "MAPSEC_ROUTE_8",
   "requires_flash": false,
-  "weather": "WEATHER_NONE",
+  "weather": "WEATHER_DYNAMIC",
   "map_type": "MAP_TYPE_ROUTE",
   "allow_cycling": true,
   "allow_escaping": false,
@@ -224,6 +224,19 @@
       "trainer_sight_or_berry_tree_id": "3",
       "script": "NULL",
       "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GARDEVOIR",
+      "x": 37,
+      "y": 29,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WALK_IN_PLACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "NULL",
+      "flag": "0"
     }
   ],
   "warp_events": [
@@ -262,10 +275,10 @@
     },
     {
       "type": "hidden_item",
-      "x": 0,
-      "y": 0,
+      "x": 38,
+      "y": 24,
       "elevation": 0,
-      "item": "ITEM_FAIRY_GEM",
+      "item": "ITEM_GARDEVOIRITE",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE8_FAIRY_GEM"
     },
     {

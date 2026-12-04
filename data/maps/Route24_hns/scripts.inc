@@ -154,9 +154,9 @@ Route24_Text_RocketDisappears:
 	.string "…\p"
 	.string "You say what? TEAM ROCKET bye-\n"
 	.string "bye a go-go? Broken it is says\l"
-	.string "you?\p"
-	.string "Oh, no! Should I do what now on\n"
-	.string "from, me?$"
+	.string "you? Hehe, think what you may.\p"
+	.string "Whispers me has heard, the one\n"
+	.string "called Eto has taken over!$"
 
 
 

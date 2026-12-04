@@ -455,7 +455,7 @@ RuinsOfAlph_EventScript_Item_SitrusBerry2::
 	end
 
 RuinsOfAlph_EventScript_Item_MoonStone::
-	finditem ITEM_MOON_STONE
+	finditem ITEM_AERODACTYLITE
 	end
 
 @ Kabuto

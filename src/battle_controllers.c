@@ -1013,7 +1013,7 @@ void BtlController_EmitPrintString(enum BattlerId battler, u32 bufferId, enum St
     stringInfo->bakScriptPartyIdx = gBattleStruct->scriptPartyIdx;
     stringInfo->hpScale = gBattleStruct->hpScale;
     stringInfo->itemEffectBattler = gPotentialItemEffectBattler;
-    stringInfo->moveType = GetMoveType(gCurrentMove);
+    stringInfo->moveType = GetBattleMoveType(gCurrentMove);
 
     for (i = 0; i < MAX_BATTLERS_COUNT; i++)
         stringInfo->abilities[i] = gBattleMons[i].ability;
@@ -2629,6 +2629,12 @@ void BtlController_HandleMoveAnimation(enum BattlerId battler)
         gAnimMoveDmg = gBattleResources->bufferA[battler][6] | (gBattleResources->bufferA[battler][7] << 8) | (gBattleResources->bufferA[battler][8] << 16) | (gBattleResources->bufferA[battler][9] << 24);
         gAnimFriendship = gBattleResources->bufferA[battler][10];
         gWeatherMoveAnim = gBattleResources->bufferA[battler][12] | (gBattleResources->bufferA[battler][13] << 8);
+
+        // Mega Sol makes Weather Ball use its sunny animation.
+        if (GetMoveEffect(move) == EFFECT_WEATHER_BALL
+         && GetBattlerAbility(battler) == ABILITY_MEGA_SOL)
+            gWeatherMoveAnim = B_WEATHER_SUN;
+
         gAnimDisableStructPtr = (struct LinkBattleAnim *)&gBattleResources->bufferA[battler][16];
         gTransformedPersonalities[battler] = gAnimDisableStructPtr->transformedMonPID;
         gTransformedShininess[battler] = gAnimDisableStructPtr->isTransformedMonShiny;
