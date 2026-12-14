@@ -1,6 +1,7 @@
 NewBarkTown_hns_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, NewBarkTown_OnTransition
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, NewBarkTown_OnFrame
+map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, NewBarkTown_OnWarpIntoMap
 	map_script MAP_SCRIPT_ON_RESUME, SetTimeEncounters
 	.byte 0
 
@@ -22,7 +23,16 @@ NewBarkTown_EventScript_ElmCallAfterLeague::
 NewBarkTown_Text_ElmName:
 	.string "PROF.ELM$"
 
+NewBarkTown_OnWarpIntoMap::
+        map_script_2 VAR_TEMP_F, 0, NewBarkTown_EventScript_SpawnPCBoxPokemon
+        .2byte 0
+
+NewBarkTown_EventScript_SpawnPCBoxPokemon::
+        callnative SpawnPCBoxPokemon
+        end
+
 NewBarkTown_OnTransition::
+        setvar VAR_TEMP_F, 0
 	goto_if_eq VAR_NEWBARK_TOWN_STATE, 2, NewBarkTown_Set_TalkToElm
 	goto_if_eq VAR_NEWBARK_TOWN_STATE, 4, NewBarkTown_Set_TalkToMom
 	end
@@ -43,9 +53,13 @@ NewBarkTown_EventScript_LabSign::
 	end
 
 NewBarkTown_EventScript_TownSign::
-	msgbox NewBarkTown_Text_Sign, MSGBOX_SIGN
-	closemessage
-	end
+    buffernumberstring STR_VAR_1, VAR_TEMP_F
+    msgbox NewBarkTown_Text_Debug, MSGBOX_SIGN
+    closemessage
+    end
+
+NewBarkTown_Text_Debug:
+    .string "Spawn test: {STR_VAR_1}$"
 
 
 NewBarkTown_EventScript_Lass::
@@ -289,3 +303,13 @@ NewBarkTown_Text_PlayersHouse:
 NewBarkTown_Text_ElmsHouse:
 	.string "PROF.ELM'S HOUSE$"
 
+
+
+NewBarkTown_EventScript_PokemonAttention::
+	msgbox NewBarkTown_Text_PokemonAttention, MSGBOX_DEFAULT
+	closemessage
+	callnative ResumePCBoxPokemonMovement
+    end
+
+NewBarkTown_Text_PokemonAttention:
+	.string "Your Pokémon enjoys your attention.$"

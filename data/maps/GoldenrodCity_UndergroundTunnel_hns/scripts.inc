@@ -165,9 +165,9 @@ GoldenrodUnderground_EventScript_Haircut1::
 	goto_if_ge VAR_0x8004, PARTY_SIZE, GoldenrodUnderground_EventScript_Declined_Haircut1
 	specialvar VAR_RESULT, ScriptGetPartyMonSpecies
 	goto_if_eq VAR_RESULT, SPECIES_EGG, GoldenrodUnderground_EventScript_Declined_Haircut1
-	checkmoney 500, 0
+	checkmoney 5000, 0
 	goto_if_eq VAR_RESULT, FALSE, GoldenrodUnderground_EventScript_NotEnough_Haircut1
-	removemoney 500
+	removemoney 5000
 	updatemoneybox 0
 	playse SE_SHOP
 	msgbox GoldenrodUnderground_Text_OlderBrotherWatchItBeautiful
@@ -227,9 +227,9 @@ GoldenrodUnderground_EventScript_Haircut2::
 	goto_if_ge VAR_0x8004, PARTY_SIZE, GoldenrodUnderground_EventScript_Declined_Haircut2
 	specialvar VAR_RESULT, ScriptGetPartyMonSpecies
 	goto_if_eq VAR_RESULT, SPECIES_EGG, GoldenrodUnderground_EventScript_Declined_Haircut2
-	checkmoney 300, 0
+	checkmoney 3000, 0
 	goto_if_eq VAR_RESULT, FALSE, GoldenrodUnderground_EventScript_NotEnough_Haircut2
-	removemoney 300
+	removemoney 3000
 	updatemoneybox 0
 	playse SE_SHOP
 	msgbox GoldenrodUnderground_Text_YoungerBrotherLookCool
@@ -321,21 +321,20 @@ GoldenrodCity_UndergroundTunnel_EventScript_Item_Antidote::
 
 
 GoldenrodUnderground_Text_YoungerBrotherOffer:
-    .string "Welcome to the POKéMON SALON!\p"
-    .string "I'm the younger and less expensive\n"
-    .string "of the two HAIRCUT BROTHERS.\p"
-    .string "I'll spiff up your POKéMON for just\n"
-    .string "¥300.\p"
-    .string "So? How about it?$"
+    .string "Welcome to the POKéMON TRAINING\n"
+    .string "SALON! I'm the younger brother.\p"
+    .string "For ¥3,000, I'll improve all six of\n"
+    .string "your POKéMON's IVs.\p"
+    .string "No IV can go above 31. Interested?$"
 
 GoldenrodUnderground_Text_YoungerBrotherAskWhich:
     .string "OK, which POKéMON should I do?$"
 
 GoldenrodUnderground_Text_YoungerBrotherLookCool:
-    .string "OK! I'll make it look cool!$"
+    .string "Let's give those stats a little boost!$"
 
 GoldenrodUnderground_Text_YoungerBrotherAllDone:
-    .string "There we go! All done!$"
+    .string "There we go! All six IVs are improved!$"
 
 GoldenrodUnderground_Text_YoungerBrotherDisappointed:
     .string "No? How disappointing!$"
@@ -344,28 +343,26 @@ GoldenrodUnderground_Text_YoungerBrotherShortOnFunds:
     .string "You're a little short on funds.$"
 
 GoldenrodUnderground_Text_YoungerBrotherOnePerDay:
-    .string "I can do only one haircut a day.\p"
+    .string "I can train only one POKéMON a day.\p"
     .string "Sorry, but I'm all done for today.$"
 
 
 
 GoldenrodUnderground_Text_OlderBrotherOffer:
-    .string "Welcome!\p"
-    .string "I run the POKéMON SALON!\p"
-    .string "I'm the older and better of the two\n"
-    .string "HAIRCUT BROTHERS.\p"
-    .string "I can make your POKéMON beautiful\n"
-    .string "for just ¥500.\p"
-    .string "Would you like me to do that?$"
+    .string "Welcome to my POKéMON TRAINING\n"
+    .string "SALON! I'm the older brother.\p"
+    .string "For ¥5,000, I'll greatly improve all\n"
+    .string "six of your POKéMON's IVs.\p"
+    .string "No IV can go above 31. Interested?$"
 
 GoldenrodUnderground_Text_OlderBrotherAskWhich:
     .string "Which POKéMON should I work on?$"
 
 GoldenrodUnderground_Text_OlderBrotherWatchItBeautiful:
-    .string "OK! Watch it become beautiful!$"
+    .string "Watch those stats reach new heights!$"
 
 GoldenrodUnderground_Text_OlderBrotherAllDone:
-    .string "There! All done!$"
+    .string "Excellent! All six IVs have improved!$"
 
 GoldenrodUnderground_Text_OlderBrotherThatsAShame:
     .string "Is that right? That's a shame!$"
@@ -374,7 +371,7 @@ GoldenrodUnderground_Text_OlderBrotherNeedMoreMoney:
     .string "You'll need more money than that.$"
 
 GoldenrodUnderground_Text_OlderBrotherOnePerDay:
-    .string "I do only one haircut a day.\n"
+    .string "I can train only one POKéMON a day.\n"
     .string "I'm done for today.$"
 
 GoldenrodUnderground_Text_SupernerdEricSeen:

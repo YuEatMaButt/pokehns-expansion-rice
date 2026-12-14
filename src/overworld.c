@@ -2727,6 +2727,21 @@ static void InitObjectEventsLocal(void)
     FollowerNPC_HandleSprite();
     UpdateFollowingPokemon();
     TryRunOnWarpIntoMapScript();
+
+    {
+        u8 i;
+        u8 offScreenCount = 0;
+
+        for (i = 0; i < OBJECT_EVENTS_COUNT; i++)
+        {
+            if (gObjectEvents[i].active
+             && gObjectEvents[i].localId >= 200
+             && gObjectEvents[i].localId <= 205
+             && gObjectEvents[i].offScreen)
+                offScreenCount++;
+        }
+        VarSet(VAR_TEMP_F, offScreenCount);
+    }
 }
 
 static void InitObjectEventsReturnToField(void)

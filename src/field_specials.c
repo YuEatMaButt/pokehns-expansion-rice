@@ -5863,14 +5863,36 @@ bool8 CheckAddCoins(void)
         return TRUE;
 }
 
-void HaircutBrother1(void)
+static void IncreaseHaircutIVs(u8 minIncrease, u8 maxIncrease)
 {
-    AdjustFriendship(&gPlayerParty[gSpecialVar_0x8004], FRIENDSHIP_EVENT_HAIRCUT1);
+    u8 i;
+    u8 iv;
+    u8 increase;
+    struct Pokemon *mon = &gPlayerParty[gSpecialVar_0x8004];
+
+    for (i = 0; i < 6; i++)
+    {
+        iv = GetMonData(mon, MON_DATA_HP_IV + i);
+        increase = minIncrease + (Random() % (maxIncrease - minIncrease + 1));
+
+        iv += increase;
+        if (iv > MAX_PER_STAT_IVS)
+            iv = MAX_PER_STAT_IVS;
+
+        SetMonData(mon, MON_DATA_HP_IV + i, &iv);
+    }
 }
 
+// Younger brother: +1 to +3 in all six stats.
+void HaircutBrother1(void)
+{
+    IncreaseHaircutIVs(1, 3);
+}
+
+// Older brother: +5 to +7 in all six stats.
 void HaircutBrother2(void)
 {
-    AdjustFriendship(&gPlayerParty[gSpecialVar_0x8004], FRIENDSHIP_EVENT_HAIRCUT2);
+    IncreaseHaircutIVs(5, 7);
 }
 
 void SwitchMonAbility(void)
@@ -6155,4 +6177,121 @@ void GivePartyMonNationalRibbon(void)
         if (GetRibbonCount(mon) > NUM_CUTIES_RIBBONS)
             TryPutSpotTheCutiesOnAir(mon, MON_DATA_NATIONAL_RIBBON);
     }
+}
+
+void IncreasePCBoxPokemonFriendship(u8 localId)
+{
+    u8 boxPosition;
+    u8 displayedCount = 0;
+    u8 target = localId - 200;
+    struct BoxPokemon *boxMon;
+    u16 friendship;
+
+    if (localId < 200 || localId > 205)
+        return;
+
+    for (boxPosition = 0; boxPosition < IN_BOX_COUNT; boxPosition++)
+    {
+        if (GetBoxMonDataAt(0, boxPosition, MON_DATA_SPECIES) == SPECIES_NONE)
+            continue;
+
+        if (GetBoxMonDataAt(0, boxPosition, MON_DATA_IS_EGG))
+            continue;
+
+        if (displayedCount++ != target)
+            continue;
+
+        boxMon = GetBoxedMonPtr(0, boxPosition);
+        if (boxMon == NULL)
+            return;
+
+        friendship = GetBoxMonData(boxMon, MON_DATA_FRIENDSHIP) + 20;
+        if (friendship > 255)
+            friendship = 255;
+
+        {
+            u8 newFriendship = friendship;
+            SetBoxMonData(boxMon, MON_DATA_FRIENDSHIP, &newFriendship);
+        }
+        return;
+    }
+}
+
+void ResumePCBoxPokemonMovement(struct ScriptContext *ctx)
+{
+    u16 localId = VarGet(VAR_LAST_TALKED);
+    u8 objectEventId;
+
+    (void)ctx;
+
+    if (localId < 200 || localId > 205)
+        return;
+
+    objectEventId = GetObjectEventIdByLocalId(localId);
+    if (objectEventId == OBJECT_EVENTS_COUNT)
+        return;
+
+    SetTrainerMovementType(&gObjectEvents[objectEventId], MOVEMENT_TYPE_WANDER_AROUND);
+}
+
+void SpawnPCBoxPokemon(struct ScriptContext *ctx)
+{
+    (void)ctx;
+    static const s16 spawnCoords[6][2] =
+    {
+        {12, 17},
+        {14, 20},
+        {18, 18},
+        {22, 19},
+        {12, 23},
+        {20, 24},
+    };
+
+    u8 boxPosition;
+    u8 spawned = 0;
+    u8 eligible = 0;
+
+    VarSet(VAR_TEMP_F, 1);
+
+    for (boxPosition = 0; boxPosition < IN_BOX_COUNT && spawned < 6; boxPosition++)
+    {
+        struct BoxPokemon *boxMon;
+        struct ObjectEventTemplate objectEventTemplate;
+        u16 species;
+        bool32 shiny;
+        bool32 female;
+        u8 objectEventId;
+
+        species = GetBoxMonDataAt(0, boxPosition, MON_DATA_SPECIES);
+        if (species == SPECIES_NONE)
+            continue;
+
+        if (GetBoxMonDataAt(0, boxPosition, MON_DATA_IS_EGG))
+            continue;
+
+        eligible++;
+        boxMon = GetBoxedMonPtr(0, boxPosition);
+        shiny = GetBoxMonDataAt(0, boxPosition, MON_DATA_IS_SHINY);
+        female = (GetBoxMonGender(boxMon) == MON_FEMALE);
+
+        memset(&objectEventTemplate, 0, sizeof(objectEventTemplate));
+
+        objectEventTemplate.localId = 200 + spawned;
+        objectEventTemplate.graphicsId = GetGraphicsIdForMon(species, shiny, female);
+        objectEventTemplate.kind = OBJ_KIND_NORMAL;
+        objectEventTemplate.x = spawnCoords[spawned][0] - MAP_OFFSET;
+        objectEventTemplate.y = spawnCoords[spawned][1] - MAP_OFFSET;
+        objectEventTemplate.elevation = 0;
+        objectEventTemplate.movementType = MOVEMENT_TYPE_WANDER_AROUND;
+        objectEventTemplate.movementRangeX = 5;
+        objectEventTemplate.movementRangeY = 5;
+        objectEventTemplate.trainerType = 0;
+        objectEventTemplate.trainerRange_berryTreeId = 0;
+
+        objectEventId = SpawnSpecialObjectEvent(&objectEventTemplate);
+        if (objectEventId != OBJECT_EVENTS_COUNT)
+            spawned++;
+    }
+
+    VarSet(VAR_TEMP_F, eligible == 0 ? 2 : spawned + 2);
 }

@@ -1,4 +1,5 @@
 #include "global.h"
+#include "constants/event_object_movement.h"
 #include "battle_setup.h"
 #include "bike.h"
 #include "bug_contest.h"
@@ -15,6 +16,7 @@
 #include "field_message_box.h"
 #include "field_move.h"
 #include "field_effect.h"
+#include "constants/field_effects.h"
 #include "field_player_avatar.h"
 #include "field_poison.h"
 #include "field_screen_effect.h"
@@ -45,6 +47,8 @@
 #include "constants/metatile_behaviors.h"
 #include "constants/songs.h"
 #include "constants/trainer_hill.h"
+
+extern const u8 NewBarkTown_EventScript_PokemonAttention[];
 
 static EWRAM_DATA u8 sWildEncounterImmunitySteps = 0;
 static EWRAM_DATA u16 sPrevMetatileBehavior = 0;
@@ -450,6 +454,23 @@ static const u8 *GetInteractedObjectEventScript(struct MapPosition *position, u8
         script = GetTrainerHillTrainerScript();
     else if (PlayerHasFollowerNPC() && objectEventId == GetFollowerNPCObjectId())
         script = GetFollowerNPCScriptPointer();
+    else if (gObjectEvents[objectEventId].localId >= 200
+          && gObjectEvents[objectEventId].localId <= 205)
+    {
+        struct ObjectEvent *pokemon = &gObjectEvents[objectEventId];
+
+        ObjectEventsTurnToEachOther(pokemon, &gObjectEvents[gPlayerAvatar.objectEventId]);
+        SetTrainerMovementType(pokemon, MOVEMENT_TYPE_NONE);
+
+        ObjectEventGetLocalIdAndMap(pokemon,
+            &gFieldEffectArguments[0],
+            &gFieldEffectArguments[1],
+            &gFieldEffectArguments[2]);
+        FieldEffectStart(FLDEFF_HEART_ICON);
+
+        IncreasePCBoxPokemonFriendship(pokemon->localId);
+        script = NewBarkTown_EventScript_PokemonAttention;
+    }
     else if (IsOverworldWildEncounter(&gObjectEvents[objectEventId], OWE_GENERATED))
         return NULL;
     else if (IsOverworldWildEncounter(&gObjectEvents[objectEventId], OWE_ANY))

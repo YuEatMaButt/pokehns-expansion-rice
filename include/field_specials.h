@@ -39,4 +39,6 @@ bool32 CheckPartyHasSpecies(u32);
 bool8 CutMoveRuinValleyCheck(void);
 void CutMoveOpenDottedHoleDoor(void);
 
+void IncreasePCBoxPokemonFriendship(u8 localId);
+
 #endif // GUARD_FIELD_SPECIALS_H
