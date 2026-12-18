@@ -2547,21 +2547,28 @@ static void Task_DexNavMain(u8 taskId)
     }
     else if (JOY_NEW(R_BUTTON))
     {
-        // check selection is valid. Play sound if invalid
-        species = DexNavGetSpecies();
+        u16 boundSpecies = VarGet(DN_VAR_SPECIES) & DEXNAV_MASK_SPECIES;
 
-        if (species != SPECIES_NONE)
+        // Unbind the currently registered Pokemon.
+        if (boundSpecies != SPECIES_NONE)
         {
-            PrintSearchableSpecies(species);
-            //PlaySE(SE_DEX_SEARCH);
-            PlayCry_Script(species, 0);
-
-            // create value to store in a var
-            VarSet(DN_VAR_SPECIES, ((sDexNavUiDataPtr->environment << 14) | species));
+            VarSet(DN_VAR_SPECIES, 0);
+            PrintSearchableSpecies(SPECIES_NONE);
         }
+        // Nothing is bound, so attempt to bind the current selection.
         else
         {
-            PlaySE(SE_FAILURE);
+            species = DexNavGetSpecies();
+
+            if (species != SPECIES_NONE)
+            {
+                PrintSearchableSpecies(species);
+                VarSet(DN_VAR_SPECIES, ((sDexNavUiDataPtr->environment << 14) | species));
+            }
+            else
+            {
+                PlaySE(SE_FAILURE);
+            }
         }
     }
     else if (JOY_NEW(A_BUTTON))
