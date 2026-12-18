@@ -14,6 +14,7 @@ CherrygroveCity_House2_EventScript_GuideGent::
         playse SE_SHOP
         updatemoneybox
         setflag FLAG_DEXNAV_GET
+        setflag DN_FLAG_DETECTOR_MODE
         msgbox CherrygroveCity_GuideHouse_Text_DexNavPurchased, MSGBOX_DEFAULT
         hidemoneybox
         release

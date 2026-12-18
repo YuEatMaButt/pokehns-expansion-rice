@@ -51,6 +51,10 @@
 #include "text.h"
 #include "text_window.h"
 #include "wild_encounter.h"
+#include "wild_encounter_ow.h"
+#include "constants/event_objects.h"
+#include "constants/event_object_movement.h"
+#include "constants/trainer_types.h"
 #include "window.h"
 #include "constants/species.h"
 #include "constants/maps.h"
@@ -135,6 +139,45 @@ struct DexNavGUI
 // RAM
 
 EWRAM_DATA static struct DexNavSearch *sDexNavSearchDataPtr = NULL;
+
+#define LOCALID_DEXNAV_HIDDEN_MON 253
+
+static void DespawnDexNavHiddenMon(void)
+{
+    u8 objectEventId = GetObjectEventIdByLocalId(LOCALID_DEXNAV_HIDDEN_MON);
+
+    if (objectEventId < OBJECT_EVENTS_COUNT
+        && IsOverworldWildEncounter(&gObjectEvents[objectEventId], OWE_MANUAL))
+    {
+        RemoveObjectEvent(&gObjectEvents[objectEventId]);
+    }
+}
+
+static bool32 SpawnDexNavHiddenMon(void)
+{
+    struct ObjectEventTemplate template = {0};
+    u8 objectEventId;
+
+    DespawnDexNavHiddenMon();
+
+    template.localId = LOCALID_DEXNAV_HIDDEN_MON;
+    template.graphicsId = sDexNavSearchDataPtr->species | OBJ_EVENT_MON;
+    template.kind = OBJ_KIND_NORMAL;
+    template.x = sDexNavSearchDataPtr->tileX - MAP_OFFSET;
+    template.y = sDexNavSearchDataPtr->tileY - MAP_OFFSET;
+    template.elevation = MapGridGetElevationAt(sDexNavSearchDataPtr->tileX, sDexNavSearchDataPtr->tileY);
+    template.movementType = MOVEMENT_TYPE_NONE;
+    template.trainerType = TRAINER_TYPE_OW_WILD_ENCOUNTER;
+    template.trainerRange_berryTreeId = sDexNavSearchDataPtr->monLevel;
+
+    objectEventId = SpawnSpecialObjectEvent(&template);
+
+    if (objectEventId >= OBJECT_EVENTS_COUNT)
+        return FALSE;
+
+    gObjectEvents[objectEventId].disableCoveringGroundEffects = TRUE;
+    return TRUE;
+}
 EWRAM_DATA static struct DexNavGUI *sDexNavUiDataPtr = NULL;
 EWRAM_DATA static u8 *sBg1TilemapBuffer = NULL;
 EWRAM_DATA u16 gDexNavSpecies = SPECIES_NONE;
@@ -972,6 +1015,7 @@ void EndDexNavSearch(void)
 {
     if (!FlagGet(DN_FLAG_SEARCHING))
         return;
+    DespawnDexNavHiddenMon();
     RemoveDexNavWindowAndGfx();
     FieldEffectStop(&gSprites[sDexNavSearchDataPtr->fldEffSpriteId], sDexNavSearchDataPtr->fldEffId);
     FREE_AND_SET_NULL(sDexNavSearchDataPtr);
@@ -1099,6 +1143,7 @@ bool32 OnStep_DexNavSearch(void)
 
     if (sDexNavSearchDataPtr->proximity < 1)
     {
+        DespawnDexNavHiddenMon();
         gDexNavSpecies = sDexNavSearchDataPtr->species;
         CreateDexNavWildMon(sDexNavSearchDataPtr->species, sDexNavSearchDataPtr->potential, sDexNavSearchDataPtr->monLevel,
                             sDexNavSearchDataPtr->abilityNum, sDexNavSearchDataPtr->heldItem, sDexNavSearchDataPtr->moves);
@@ -2648,8 +2693,12 @@ bool32 TryFindHiddenPokemon(void)
         }
 
         // find tile for hidden mon and start effect if possible
-        if (!TryStartHiddenMonFieldEffect(sDexNavSearchDataPtr->environment, 8, 8, TRUE))
+        if (!TryStartHiddenMonFieldEffect(sDexNavSearchDataPtr->environment, 8, 8, TRUE)
+            || !SpawnDexNavHiddenMon())
         {
+            if (sDexNavSearchDataPtr->fldEffSpriteId != MAX_SPRITES)
+                FieldEffectStop(&gSprites[sDexNavSearchDataPtr->fldEffSpriteId], sDexNavSearchDataPtr->fldEffId);
+
             FREE_AND_SET_NULL(sDexNavSearchDataPtr);
             FlagClear(DN_FLAG_SEARCHING);
             return FALSE;

@@ -129,6 +129,7 @@ CherryGroveCity_EventScript_GentTour::
 	setvar VAR_CHERRYGROVE_CITY_STATE, 1
 	goto_if_set FLAG_DEXNAV_GET, CherryGroveCity_EventScript_GentTour_DexNavDone
 	setflag FLAG_DEXNAV_GET
+	setflag DN_FLAG_DETECTOR_MODE
 	msgbox CherrygroveCity_Text_DexNavUnlocked, MSGBOX_DEFAULT
 CherryGroveCity_EventScript_GentTour_DexNavDone::
 	fadedefaultbgm
