@@ -823,8 +823,10 @@ void SetOverworldObjectSpecies(struct ScriptContext *ctx)
 static bool32 CreateEnemyPartyOWE(struct InfoOWE *info, s32 x, s32 y)
 {
     const struct WildPokemonInfo *wildMonInfo;
+    const struct WildPokemonInfo *hiddenMonInfo;
     enum WildPokemonArea wildArea;
     enum TimeOfDay timeOfDay;
+    enum TimeOfDay hiddenTimeOfDay;
     u32 headerId = GetCurrentMapWildMonHeaderId();
     u32 metatileBehavior = MapGridGetMetatileBehaviorAt(x, y);
 
@@ -839,9 +841,10 @@ static bool32 CreateEnemyPartyOWE(struct InfoOWE *info, s32 x, s32 y)
                 return FALSE;
             else if (!TryGenerateBattlePikeWildMon(TRUE))
                 return FALSE;
-            
+
             return TRUE;
         }
+
         if (gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PYRAMID_FLOOR
          || gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PYRAMID_FLOOR_HNS)
         {
@@ -872,35 +875,34 @@ static bool32 CreateEnemyPartyOWE(struct InfoOWE *info, s32 x, s32 y)
         wildMonInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].landMonsInfo;
     }
 
-    if (wildMonInfo == NULL)
-        return FALSE;
+    hiddenTimeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_HIDDEN);
+    hiddenMonInfo = gWildMonHeaders[headerId].encounterTypes[hiddenTimeOfDay].hiddenMonsInfo;
 
-    /*
-    These functions perform checks of various encounter types in the following order:
-        1. Attempt to generate a Roamer Encounter
-        2. Attempt to generate a Feebas Encounter
-        3. Attempt to generate a Mass Outbreak Encounter
-        4. Attempt to generate a Standard Wild Encounter
-    
-    The structure of this statement ensures that only one of these encounter types can succeed per call,
-    with the resultant wild mon being created in gEnemyParty[0].
-    If none of these checks succeed, speciesId is set to SPECIES_NONE and FALSE is returned.
-    */
+    // Manual OWEs retain their original encounter behavior.
+    if (info->category != OWE_CATEGORY_UNDEFINED)
+    {
+        if (wildMonInfo == NULL)
+            return FALSE;
 
-    if (info->category == OWE_CATEGORY_UNDEFINED)
+        return TryGenerateWildMon(wildMonInfo, wildArea, 0);
+    }
+
+    // Preserve special encounters when a regular encounter table exists.
+    if (wildMonInfo != NULL)
     {
         if (TryStartRoamerEncounter() && !OWE_DoesOWERoamerExist())
         {
             info->category = gEncounteredRoamerIndex;
             return TRUE;
         }
-        else if (WE_OWE_FEEBAS_SPOTS && MetatileBehavior_IsWaterWildEncounter(metatileBehavior) && CheckFeebasAtCoords(x, y))
+        else if (WE_OWE_FEEBAS_SPOTS
+              && MetatileBehavior_IsWaterWildEncounter(metatileBehavior)
+              && CheckFeebasAtCoords(x, y))
         {
             CreateWildMon(gWildFeebas.species, ChooseWildMonLevel(&gWildFeebas, 0, WILD_AREA_FISHING));
             info->category = OWE_CATEGORY_FEEBAS;
             if (WE_OWE_PREVENT_FEEBAS_DESPAWN)
                 info->noDespawn = TRUE;
-
             return TRUE;
         }
         else if (DoMassOutbreakEncounterTest() && MetatileBehavior_IsLandWildEncounter(metatileBehavior))
@@ -909,11 +911,25 @@ static bool32 CreateEnemyPartyOWE(struct InfoOWE *info, s32 x, s32 y)
             info->category = OWE_CATEGORY_MASS_OUTBREAK;
             return TRUE;
         }
-        else
-        {
-            return TryGenerateWildMon(wildMonInfo, wildArea, 0);
-        }
     }
+
+    // Hidden land Pokémon have a 10% chance to replace a generated land OWE.
+    if (wildArea == WILD_AREA_LAND
+     && hiddenMonInfo != NULL
+     && hiddenMonInfo->wildPokemon != NULL
+     && hiddenMonInfo->encounterRate == 0
+     && Random() % 100 < 10)
+    {
+        u8 hiddenMonIndex = Random() % 3;
+        const struct WildPokemon *hiddenMon = &hiddenMonInfo->wildPokemon[hiddenMonIndex];
+
+        CreateWildMon(hiddenMon->species,
+                      ChooseWildMonLevel(hiddenMonInfo->wildPokemon, hiddenMonIndex, WILD_AREA_HIDDEN));
+        return TRUE;
+    }
+
+    if (wildMonInfo == NULL)
+        return FALSE;
 
     return TryGenerateWildMon(wildMonInfo, wildArea, 0);
 }
