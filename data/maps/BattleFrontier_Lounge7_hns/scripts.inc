@@ -529,6 +529,16 @@ BattleFrontier_Lounge7_Text_RockSlideDesc_hns::
 	.string "are hurled. May\n"
 	.string "cause flinching.$"
 
+BattleFrontier_Lounge7_Text_EarthPowerDesc::
+    .string "The user makes\n"
+    .string "the ground below\n"
+    .string "erupt with power.$"
+
+BattleFrontier_Lounge7_Text_IronHeadDesc::
+    .string "Slams the target\n"
+    .string "with its steel-\n"
+    .string "hard head.$"
+
 BattleFrontier_Lounge7_Text_CounterDesc_hns::
 	.string "Retaliates any\n"
 	.string "physical hit with\n"

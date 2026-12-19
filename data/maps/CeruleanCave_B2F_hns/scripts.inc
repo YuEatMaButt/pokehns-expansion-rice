@@ -32,7 +32,7 @@ CeruleanCave3_EventScript_UltraBall::
 
 CeruleanCave3_EventScript_LeafStatus::
     goto_if_not_defeated TRAINER_LEAF_HNS, CeruleanCave3_EventScript_Leaf //Pretty simple, if undefeated Leaf will introduce herself.
-	goto_if_unset TRAINER_LEAF_HNS, CeruleanCave3_EventScript_LeafRematch //Also simple, if defeated Leaf will request a rematch.
+	goto CeruleanCave3_EventScript_LeafRematch //Also simple, if defeated Leaf will request a rematch.
     end //If the above are NOT true, do nothing.
 
 CeruleanCave3_EventScript_Leaf::
@@ -238,7 +238,7 @@ CeruleanCave3_Text_LeafRematchRequest:
 	.string "Hey there, {PLAYER}!\p"
 	.string "This cave is a great spot\n"
 	.string "for training!\p"
-	.string "Up for a rematch? Got something\n"
+	.string "Up for a rematch? I've got something\n"
 	.string "nice you could use if you win!$"
 
 CeruleanCave3_EventScript_RematchLeafDeclined:

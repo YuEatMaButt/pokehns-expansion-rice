@@ -2476,9 +2476,19 @@ void ShowScrollableMultichoice(void)
         task->tTaskId = taskId;
         break;
     case SCROLL_MULTI_BF_MOVE_TUTOR_1:
+        task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
+        task->tNumItems = 12;
+        task->tLeft = 15;
+        task->tTop = 1;
+        task->tWidth = 14;
+        task->tHeight = 12;
+        task->tKeepOpenAfterSelect = FALSE;
+        task->tTaskId = taskId;
+        break;
+
     case SCROLL_MULTI_BF_MOVE_TUTOR_2:
         task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
-        task->tNumItems = 11;
+        task->tNumItems = 12;
         task->tLeft = 15;
         task->tTop = 1;
         task->tWidth = 14;
@@ -2662,6 +2672,7 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         COMPOUND_STRING("MEGA KICK{CLEAR_TO 0x4E}48BP"),
         COMPOUND_STRING("BODY SLAM{CLEAR_TO 0x4E}48BP"),
         COMPOUND_STRING("ROCK SLIDE{CLEAR_TO 0x4E}48BP"),
+        COMPOUND_STRING("IRON HEAD{CLEAR_TO 0x4E}48BP"),
         COMPOUND_STRING("COUNTER{CLEAR_TO 0x4E}48BP"),
         COMPOUND_STRING("THUNDER WAVE{CLEAR_TO 0x4E}48BP"),
         COMPOUND_STRING("SWORDS DANCE{CLEAR_TO 0x4E}48BP"),
@@ -2676,6 +2687,7 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         COMPOUND_STRING("ICY WIND{CLEAR_TO 0x4E}24BP"),
         COMPOUND_STRING("ENDURE{CLEAR_TO 0x4E}48BP"),
         COMPOUND_STRING("PSYCH UP{CLEAR_TO 0x4E}48BP"),
+        COMPOUND_STRING("EARTH POWER{CLEAR_TO 0x4E}48BP"),
         COMPOUND_STRING("ICE PUNCH{CLEAR_TO 0x4E}48BP"),
         COMPOUND_STRING("THUNDERPUNCH{CLEAR_TO 0x4E}48BP"),
         COMPOUND_STRING("FIRE PUNCH{CLEAR_TO 0x4E}48BP"),
@@ -3267,20 +3279,24 @@ static void ShowBattleFrontierTutorWindow(enum ScrollMulti menu, u16 selection)
 
 static void ShowBattleFrontierTutorMoveDescription(enum ScrollMulti menu, u16 selection)
 {
+extern const u8 BattleFrontier_Lounge7_Text_IronHeadDesc[];
+extern const u8 BattleFrontier_Lounge7_Text_EarthPowerDesc[];
+
     static const u8 *const sBattleFrontier_TutorMoveDescriptions1[] =
-    {
-        BattleFrontier_Lounge7_Text_SoftboiledDesc,
-        BattleFrontier_Lounge7_Text_SeismicTossDesc,
-        BattleFrontier_Lounge7_Text_DreamEaterDesc,
-        BattleFrontier_Lounge7_Text_MegaPunchDesc,
-        BattleFrontier_Lounge7_Text_MegaKickDesc,
-        BattleFrontier_Lounge7_Text_BodySlamDesc,
-        BattleFrontier_Lounge7_Text_RockSlideDesc,
-        BattleFrontier_Lounge7_Text_CounterDesc,
-        BattleFrontier_Lounge7_Text_ThunderWaveDesc,
-        BattleFrontier_Lounge7_Text_SwordsDanceDesc,
-        gText_Exit,
-    };
+{
+    BattleFrontier_Lounge7_Text_SoftboiledDesc,
+    BattleFrontier_Lounge7_Text_SeismicTossDesc,
+    BattleFrontier_Lounge7_Text_DreamEaterDesc,
+    BattleFrontier_Lounge7_Text_MegaPunchDesc,
+    BattleFrontier_Lounge7_Text_MegaKickDesc,
+    BattleFrontier_Lounge7_Text_BodySlamDesc,
+    BattleFrontier_Lounge7_Text_RockSlideDesc,
+    BattleFrontier_Lounge7_Text_IronHeadDesc,
+    BattleFrontier_Lounge7_Text_CounterDesc,
+    BattleFrontier_Lounge7_Text_ThunderWaveDesc,
+    BattleFrontier_Lounge7_Text_SwordsDanceDesc,
+    gText_Exit,
+};
 
     static const u8 *const sBattleFrontier_TutorMoveDescriptions2[] =
     {
@@ -3291,6 +3307,7 @@ static void ShowBattleFrontierTutorMoveDescription(enum ScrollMulti menu, u16 se
         BattleFrontier_Lounge7_Text_IcyWindDesc,
         BattleFrontier_Lounge7_Text_EndureDesc,
         BattleFrontier_Lounge7_Text_PsychUpDesc,
+        BattleFrontier_Lounge7_Text_EarthPowerDesc,
         BattleFrontier_Lounge7_Text_IcePunchDesc,
         BattleFrontier_Lounge7_Text_ThunderPunchDesc,
         BattleFrontier_Lounge7_Text_FirePunchDesc,
@@ -6239,12 +6256,12 @@ void SpawnPCBoxPokemon(struct ScriptContext *ctx)
     (void)ctx;
     static const s16 spawnCoords[6][2] =
     {
-        {12, 17},
-        {14, 20},
-        {18, 18},
+        {23, 17},
+        {29, 20},
+        {25, 22},
         {22, 19},
-        {12, 23},
-        {20, 24},
+        {27, 23},
+        {23, 23},
     };
 
     u8 boxPosition;
@@ -6283,8 +6300,8 @@ void SpawnPCBoxPokemon(struct ScriptContext *ctx)
         objectEventTemplate.y = spawnCoords[spawned][1] - MAP_OFFSET;
         objectEventTemplate.elevation = 0;
         objectEventTemplate.movementType = MOVEMENT_TYPE_WANDER_AROUND;
-        objectEventTemplate.movementRangeX = 5;
-        objectEventTemplate.movementRangeY = 5;
+        objectEventTemplate.movementRangeX = 10;
+        objectEventTemplate.movementRangeY = 10;
         objectEventTemplate.trainerType = 0;
         objectEventTemplate.trainerRange_berryTreeId = 0;
 
