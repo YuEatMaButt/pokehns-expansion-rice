@@ -33,6 +33,7 @@ CherrygroveCity_House2_EventScript_GuideGent_NotEnoughMoney::
         end
 
 CherrygroveCity_House2_EventScript_GuideGent_AlreadyHasDexNav::
+        setflag DN_FLAG_DETECTOR_MODE
         msgbox CherrygroveCity_GuideHouse_Text_GuideGent, MSGBOX_DEFAULT
         release
         end

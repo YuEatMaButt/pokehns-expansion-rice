@@ -877,7 +877,6 @@ static bool32 CreateEnemyPartyOWE(struct InfoOWE *info, s32 x, s32 y)
 
     hiddenTimeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_HIDDEN);
     hiddenMonInfo = gWildMonHeaders[headerId].encounterTypes[hiddenTimeOfDay].hiddenMonsInfo;
-
     // Manual OWEs retain their original encounter behavior.
     if (info->category != OWE_CATEGORY_UNDEFINED)
     {
@@ -918,7 +917,7 @@ static bool32 CreateEnemyPartyOWE(struct InfoOWE *info, s32 x, s32 y)
      && hiddenMonInfo != NULL
      && hiddenMonInfo->wildPokemon != NULL
      && hiddenMonInfo->encounterRate == 0
-     && Random() % 100 < 10)
+     && Random() % 100 < 5)
     {
         u8 hiddenMonIndex = Random() % 3;
         const struct WildPokemon *hiddenMon = &hiddenMonInfo->wildPokemon[hiddenMonIndex];
