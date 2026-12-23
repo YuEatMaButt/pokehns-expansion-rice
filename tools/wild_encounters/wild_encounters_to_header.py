@@ -90,6 +90,8 @@ class WildEncounterAssembler:
                 fields = wild_encounter_group["fields"]
                 for field in fields:
                     field_type = field["type"]
+                    if "encounter_rates" not in field:
+                        continue
                     macro_base = "ENCOUNTER_CHANCE_" + field_type.upper()
                     previous_group = None
                     previous_macro = None
