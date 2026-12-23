@@ -31,7 +31,7 @@
   ],
   "object_events": [
     {
-      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_TURTWIG",
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_LITTEN",
       "x": 16,
       "y": 14,
       "elevation": 0,
@@ -44,7 +44,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_PACHIRISU",
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_ROWLET",
       "x": 9,
       "y": 2,
       "elevation": 0,
@@ -57,7 +57,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_STARLY",
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_PIKIPEK",
       "x": 20,
       "y": 16,
       "elevation": 0,
@@ -70,7 +70,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_CHATOT",
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_CUTIEFLY",
       "x": 13,
       "y": 21,
       "elevation": 0,
@@ -83,7 +83,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_CHERUBI",
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GRUBBIN",
       "x": 15,
       "y": 10,
       "elevation": 0,
@@ -96,7 +96,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_SHINX",
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_POPPLIO",
       "x": 33,
       "y": 6,
       "elevation": 0,
@@ -109,7 +109,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_STARAVIA",
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_PIKIPEK",
       "x": 4,
       "y": 4,
       "elevation": 0,
@@ -122,7 +122,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_BUNEARY",
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_ROCKRUFF",
       "x": 23,
       "y": 2,
       "elevation": 0,
