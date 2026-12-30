@@ -735,7 +735,26 @@ static void ShowMapNamePopUpWindow(void)
     else
     {
         withoutPrefixPtr = &(mapDisplayHeader[6]);
-        GetMapName(withoutPrefixPtr, gMapHeader.regionMapSectionId, 0);
+        if (gSaveBlock1Ptr->location.mapGroup == 0
+             && (gSaveBlock1Ptr->location.mapNum == 71
+              || gSaveBlock1Ptr->location.mapNum == 74
+              || gSaveBlock1Ptr->location.mapNum == 76
+              || gSaveBlock1Ptr->location.mapNum == 77
+              || gSaveBlock1Ptr->location.mapNum == 82
+              || gSaveBlock1Ptr->location.mapNum == 83
+              || gSaveBlock1Ptr->location.mapNum == 88))
+            switch (gSaveBlock1Ptr->location.mapNum)
+            {
+            case 71: StringCopy(withoutPrefixPtr, COMPOUND_STRING("ONE ISLAND")); break;
+            case 74: StringCopy(withoutPrefixPtr, COMPOUND_STRING("TWO ISLAND")); break;
+            case 76: StringCopy(withoutPrefixPtr, COMPOUND_STRING("FOUR ISLAND")); break;
+            case 77: StringCopy(withoutPrefixPtr, COMPOUND_STRING("FIVE ISLAND")); break;
+            case 82: StringCopy(withoutPrefixPtr, COMPOUND_STRING("THREE ISLAND")); break;
+            case 83: StringCopy(withoutPrefixPtr, COMPOUND_STRING("SIX ISLAND")); break;
+            case 88: StringCopy(withoutPrefixPtr, COMPOUND_STRING("SEVEN ISLAND")); break;
+            }
+        else
+            GetMapName(withoutPrefixPtr, gMapHeader.regionMapSectionId, 0);
     }
 
     if (OW_POPUP_GENERATION == GEN_5)
